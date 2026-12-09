@@ -1,0 +1,42 @@
+{
+  "run_started_utc": "2026-12-09T22:11:19+00:00",
+  "elapsed_seconds": 0.039,
+  "host": "82b9994adf4b",
+  "python_version": "3.13.18",
+  "inputs": {
+    "airports": "data/airports.csv",
+    "countries": "data/countries.csv"
+  },
+  "airport_types_kept": [
+    "large_airport",
+    "medium_airport",
+    "small_airport"
+  ],
+  "records": {
+    "airports_read": 817,
+    "countries_read": 249,
+    "duplicates_removed": 1,
+    "rejected": 6,
+    "excluded_by_type": 168,
+    "airports_written": 642,
+    "summary_rows_written": 7,
+    "all_records_accounted_for": true
+  },
+  "rejected_by_reason": {
+    "invalid_elevation": 1,
+    "invalid_latitude": 1,
+    "invalid_longitude": 1,
+    "missing_iso_country": 1,
+    "unknown_country": 1,
+    "unknown_type": 1
+  },
+  "outputs": {
+    "summary": "output/airports_by_country.csv",
+    "airports": "output/airports_clean.csv",
+    "rejected": "output/rejected_records.csv",
+    "metrics": "output/run_metrics.json"
+  },
+  "database": {
+    "loaded": false
+  }
+}

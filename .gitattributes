@@ -1,0 +1,4 @@
+# Keep Unix line endings in every text file, also on Windows, so files in the image
+# and the expected output match byte for byte.
+* text=auto eol=lf
+*.png binary

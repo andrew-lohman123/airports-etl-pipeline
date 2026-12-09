@@ -1,0 +1,11 @@
+id,ident,type,name,latitude_deg,longitude_deg,elevation_ft,continent,iso_country,iso_region,municipality,scheduled_service,iata_code,keywords
+1,BIKF,large_airport,Keflavik International Airport,63.985001,-22.6056,171,EU,IS,IS-2,Reykjavík,yes,KEF,
+2,BIRK,medium_airport,Reykjavik Airport,64.129997,-21.940599,60,EU,IS,IS-1,Reykjavík,yes,RKV,
+3,FYWH,large_airport,Hosea Kutako International Airport,-22.4799,17.4709,5640,AF,NA,NA-KH,Windhoek,yes,WDH,
+4,FYWE,medium_airport,Eros Airport,-22.612223,17.080208,5575,AF,NA,NA-KH,Windhoek,yes,ERS,
+5,FYXX,small_airport,Farm Strip,-23.0,18.0,,AF, na ,NA-HA,,,,
+6,BIXX,closed,Old Strip,65.0,-20.0,100,EU,IS,IS-6,,no,,
+2,BIRK,medium_airport,Reykjavik Airport (second copy),64.129997,-21.940599,60,EU,IS,IS-1,Reykjavík,yes,RKV,
+7,QQ01,small_airport,Unknown Country Strip,10.0,10.0,10,AF,QQ,,,no,,
+8,XX02,small_airport,Bad Latitude Strip,95.0,10.0,10,EU,IS,,,no,,
+9,XX03,heliport,,64.0,-21.0,abc,EU,IS,,,maybe,,

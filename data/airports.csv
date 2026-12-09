@@ -1,0 +1,818 @@
+id,ident,type,name,latitude_deg,longitude_deg,elevation_ft,continent,iso_country,iso_region,municipality,scheduled_service,icao_code,iata_code,gps_code,local_code,home_link,wikipedia_link,keywords
+30709,BIAE,small_airport,Arngerðareyri Airport,65.90470123291016,-22.363300323486328,20,EU,IS,IS-4,Arngerðareyri,no,,,BIAE,,,,
+30710,BIAL,small_airport,Álftaver Airport,63.53979,-18.44374,160,EU,IS,IS-8,Álftaver,no,,,BIAL,,,,
+117,BIAR,large_airport,Akureyri International Airport,65.656573,-18.072018,6,EU,IS,IS-6,Akureyri,yes,BIAR,AEY,BIAR,,https://www.innanlandsflugvellir.is/en/akureyri-airport/,https://en.wikipedia.org/wiki/Akureyri_Airport,
+30712,BIBA,small_airport,Bakki Airport,63.556099,-20.137501,45,EU,IS,IS-8,Bakki,no,BIBA,,BIBA,,,https://en.wikipedia.org/wiki/Bakki_Airport,
+118,BIBD,medium_airport,Bildudalur Airport,65.641296,-23.5462,18,EU,IS,IS-4,Bildudalur,no,BIBD,BIU,BIBD,,,https://en.wikipedia.org/wiki/B%C3%ADldudalur_Airport,
+30700,BIBF,small_airport,Borgarfjörður eystri Airport,65.516769,-13.81578,80,EU,IS,IS-7,Borgarfjörður eystri,no,BIBF,BGJ,BIBF,,,,
+30713,BIBI,small_airport,Baeir Airport,66.097838,-22.569713,60,EU,IS,IS-4,Baeir,no,,,BIBI,,,,
+30759,BIBK,closed,Bakkafjörður Airport,66.021896,-14.8244,14,EU,IS,IS-6,Bakkafjörður,no,,,,,,,"BIBK, BJD"
+30771,BIBL,small_airport,Blönduós Airport,65.644997,-20.2875,131,EU,IS,IS-5,Blönduós,no,BIBL,BLO,BIBL,,,https://en.wikipedia.org/wiki/Bl%C3%B6ndu%C3%B3s_Airport,
+30789,BIBR,small_airport,Búðardalur Airport,65.074583,-21.802193,131,EU,IS,IS-3,Búðardalur,no,BIBR,,BIBR,,,,
+30807,BIBV,small_airport,Breiðdalsvík Airport,64.790037,-14.043927,8,EU,IS,IS-7,Breiðdalsvík,no,BIBV,BXV,BIBV,,,https://en.wikipedia.org/wiki/Brei%C3%B0dalsv%C3%ADk_Airport,
+30714,BIDA,closed,Dagverðará Airport,64.744617,-23.726521,130,EU,IS,IS-3,Dagverðará,no,,,,,,,BIDA
+30922,BIDV,small_airport,Djúpivogur Airport,64.642372,-14.277297,9,EU,IS,IS-7,Djúpivogur,no,BIDV,DJU,BIDV,,,https://en.wikipedia.org/wiki/Dj%C3%BApivogur_Airport,
+119,BIEG,medium_airport,Egilsstaðir Airport,65.2833023071289,-14.401399612426758,76,EU,IS,IS-7,Egilsstaðir,yes,BIEG,EGS,BIEG,,,https://en.wikipedia.org/wiki/Egilssta%C3%B0ir_Airport,
+31058,BIFF,closed,Fáskrúðsfjörður Airport,64.931456,-14.047957,15,EU,IS,IS-7,Fáskrúðsfjörður,no,,,,,,https://en.wikipedia.org/wiki/F%C3%A1skr%C3%BA%C3%B0sfj%C3%B6r%C3%B0ur_Airport,"Faskrudsfjordur, BIFF, FAS"
+30716,BIFL,small_airport,Flúðir Airport,64.144595,-20.327069,270,EU,IS,IS-8,Flúðir,no,BIFL,,BIFL,,,,
+31041,BIFM,small_airport,Fagurhólsmýri Airport,63.874699,-16.6411,56,EU,IS,IS-7,Fagurhólsmýri,no,BIFM,FAG,BIFM,,,https://en.wikipedia.org/wiki/Fagurh%C3%B3lsm%C3%BDri_Airport,
+30717,BIFZ,small_airport,Forsæti Airport,63.84816,-20.716267,32,EU,IS,IS-8,Forsæti,no,,,BIFZ,,,,
+31559,BIGF,small_airport,Grundarfjörður Airport,64.991402,-23.224701,17,EU,IS,IS-3,Grundarfjörður,no,BIGF,GUU,BIGF,,,https://en.wikipedia.org/wiki/Grundarfj%C3%B6r%C3%B0ur_Airport,
+30719,BIGH,small_airport,Gunnarsholt Airport,63.85329818725586,-20.262800216674805,200,EU,IS,IS-8,Gunnarsholt,no,,,BIGH,,,,
+31531,BIGJ,small_airport,Gjögur Airport,65.9953,-21.3269,83,EU,IS,IS-4,Gjögur,no,BIGJ,GJR,BIGJ,,,https://en.wikipedia.org/wiki/Gj%C3%B6gur_Airport,
+31549,BIGR,medium_airport,Grímsey Airport,66.5458,-18.0173,66,EU,IS,IS-6,Grímsey/Sandvík,yes,BIGR,GRY,BIGR,,https://www.innanlandsflugvellir.is/en/grimsey-airport,https://en.wikipedia.org/wiki/Gr%C3%ADmsey_Airport,Sandvík
+30720,BIGS,small_airport,Grímsstaðir Airport,65.633394,-16.154178,1279,EU,IS,IS-6,Grímsstaðir,no,BIGS,,BIGS,,,,
+30721,BIHE,small_airport,Herðubreiðarlindir Airport,65.190902,-16.204902,1500,EU,IS,IS-7,Herðubreiðarlindir,no,BIHE,,BIHE,,,https://fr.wikipedia.org/wiki/A%C3%A9roport_du_Her%C3%B0ubrei%C3%B0arlindir,Moved marker across the river to map lpcation. ICAO per Doc 7910.
+30722,BIHI,small_airport,Hveravellir Airport,64.886101,-19.4925,2000,EU,IS,IS-5,Hveravellir,no,BIHI,,BIHI,,,,
+31656,BIHK,small_airport,Hólmavík Airport,65.704697,-21.6964,90,EU,IS,IS-4,Hólmavík,no,BIHK,HVK,BIHK,,,https://en.wikipedia.org/wiki/H%C3%B3lmav%C3%ADk_Airport,
+30723,BIHL,small_airport,Hella Airport,63.8358,-20.377501,66,EU,IS,IS-8,Hella,no,BIHL,,BIHL,,,,
+120,BIHN,medium_airport,Hornafjörður Airport,64.295601,-15.2272,24,EU,IS,IS-8,Höfn,yes,BIHN,HFN,BIHN,,,https://en.wikipedia.org/wiki/Hornafj%C3%B6r%C3%B0ur_Airport,
+30724,BIHR,small_airport,Hvolsvöllur Airport,63.752743,-20.250893,109,EU,IS,IS-8,Hvolsvöllur,no,,,BIHR,,,,
+30725,BIHS,small_airport,Hrafnseyri Airport,65.75716,-23.461404,30,EU,IS,IS-4,Hrafnseyri,no,,,BIHS,,,,
+30726,BIHT,closed,Holt Airport,66.01418,-23.441691,10,EU,IS,IS-4,Flateyri,no,,,,,,,"BIHT, FLI"
+121,BIHU,medium_airport,Húsavík Airport,65.952301,-17.426001,48,EU,IS,IS-6,Húsavík,no,BIHU,HZK,BIHU,,,https://en.wikipedia.org/wiki/H%C3%BAsav%C3%ADk_Airport,
+31657,BIHV,small_airport,Krókstaðarmelar Airport,65.270241,-20.848696,164,EU,IS,IS-5,Hvammstangi,no,,,BIHV,,,,HVM
+30728,BIHY,small_airport,Hrísey Airport,65.989204,-18.394117,15,EU,IS,IS-6,Hrísey,no,,,BIHY,,,,
+30729,BIHZ,small_airport,Húsafell Airport,64.699773,-20.89216,380,EU,IS,IS-3,Húsafell,no,BIHZ,,BIHZ,,,,
+31603,BIID,closed,Ingjaldssanður Airport,66.050003,-23.6961,70,EU,IS,IS-4,Onundarfjörður,no,,,,,,,"BIID, HLO"
+122,BIIS,medium_airport,Ísafjörður Airport,66.058098,-23.1353,8,EU,IS,IS-4,Ísafjörður,yes,BIIS,IFJ,BIIS,,https://www.isavia.is/en/isafjordur-airport,https://en.wikipedia.org/wiki/%C3%8Dsafj%C3%B6r%C3%B0ur_Airport,
+30731,BIKA,small_airport,Kaldármelar Airport,64.7789,-22.256901,160,EU,IS,IS-3,Kaldármelar,no,BIKA,,BIKA,,,,
+30732,BIKE,small_airport,Kerlingafjöll Airport,64.705002,-19.410601,2100,EU,IS,IS-8,Kerlingafjöll,no,BIKE,,BIKE,,,,
+123,BIKF,large_airport,Keflavik International Airport,63.985001,-22.6056,171,EU,IS,IS-2,Reykjavík,yes,BIKF,KEF,BIKF,,https://www.isavia.is/en/keflavik-airport,https://en.wikipedia.org/wiki/Keflav%C3%ADk_International_Airport,"Keflavik Naval Air Station, REK"
+30733,BIKJ,small_airport,Kroksfjard-Arnes Airport,65.46700286865234,-21.950000762939453,49,EU,IS,IS-4,Kroksfjard-arnes,no,,,BIKJ,,,,
+30734,BIKL,small_airport,Kirkjubæjarklaustur Airport,63.792861,-18.003531,66,EU,IS,IS-8,Kirkjubæjarklaustur,no,BIKL,,BIKL,,,,
+32121,BIKP,small_airport,Kópasker Airport,66.310799,-16.4667,20,EU,IS,IS-6,Kópasker,no,BIKP,OPA,BIKP,,,https://en.wikipedia.org/wiki/K%C3%B3pasker_Airport,
+32246,BIKR,small_airport,Sauðárkrókur Airport,65.73169708249999,-19.572799682599996,8,EU,IS,IS-5,Sauðárkrókur,no,BIKR,SAK,BIKR,,,https://en.wikipedia.org/wiki/Sau%C3%B0%C3%A1rkr%C3%B3kur_Airport,
+30735,BIMK,small_airport,Múlakot Airport,63.714103,-19.88121,260,EU,IS,IS-8,Múlakot,no,BIMK,,BIMK,,,,
+30736,BIMM,small_airport,Melgerðismelar Airport,65.48266,-18.170106,89,EU,IS,IS-6,Melgerðismelar,no,BIMM,,BIMM,,,,
+30738,BIMS,small_airport,Tungubakkar Airport,64.181754,-21.706101,5,EU,IS,IS-1,Tungubakkar,no,BIMS,,BIMS,,https://fkm.is/index.php,,Mosfellsbær
+30740,BIND,small_airport,Nýjidalur Airport,64.719566,-18.067031,2625,EU,IS,IS-8,Nýjidalur,no,BIND,,BIND,,,,
+32044,BINF,small_airport,Norðfjörður Airport,65.131897,-13.7464,13,EU,IS,IS-7,Norðfjörður,no,BINF,NOR,BINF,,,https://en.wikipedia.org/wiki/Nor%C3%B0fj%C3%B6r%C3%B0ur_Airport,
+32096,BIOF,closed,Ólafsfjörður Airport,66.083298,-18.6667,32,EU,IS,IS-6,Ólafsfjörður,no,,,,,,https://en.wikipedia.org/wiki/%C3%93lafsfj%C3%B6r%C3%B0ur_Airport,"BIOF, OFJ"
+124,BIPA,closed,Patreksfjörður Airport,65.555801,-23.965,11,EU,IS,IS-4,Patreksfjörður,no,,,,,,https://en.wikipedia.org/wiki/Patreksfj%C3%B6r%C3%B0ur_Airport,"BIPA, PFJ"
+32207,BIRE,small_airport,Reykhólar Airport,65.45262908935547,-22.20611572265625,60,EU,IS,IS-4,Reykhólar,no,BIRE,RHA,BIRE,,,,
+30741,BIRF,small_airport,Rif Airport,64.911377,-23.818205,18,EU,IS,IS-3,Rif,no,BIRF,OLI,BIRF,,,https://en.wikipedia.org/wiki/Rif_Airport,
+32205,BIRG,small_airport,Raufarhöfn Airport,66.406403,-15.9183,39,EU,IS,IS-6,Raufarhöfn,no,BIRG,RFN,BIRG,,,https://en.wikipedia.org/wiki/Raufarh%C3%B6fn_Airport,
+125,BIRK,medium_airport,Reykjavík Domestic Airport,64.128732,-21.93759,48,EU,IS,IS-1,Reykjavík,yes,BIRK,RKV,BIRK,,,https://en.wikipedia.org/wiki/Reykjav%C3%ADk_Airport,REK
+31973,BIRL,medium_airport,Mývatn Airport,65.6558,-16.9181,1030,EU,IS,IS-6,Myvatn,no,BIRL,MVA,BIRL,,,https://en.wikipedia.org/wiki/M%C3%BDvatn_Airport,Reykjahlíð
+30742,BIRS,small_airport,Reykjanes Airport,65.9142,-22.4214,10,EU,IS,IS-4,Reykjanes,no,BIRS,,BIRS,,,,
+30743,BISA,small_airport,Sandá Airport,65.134399,-19.663099,1580,EU,IS,IS-5,Sandá,no,,,BI42,BI42,,,
+30744,BISF,small_airport,Selfoss Airport,63.929199,-21.0378,45,EU,IS,IS-8,Selfoss,no,BISF,,BISF,,,https://en.wikipedia.org/wiki/Selfoss_Airport,
+30745,BISG,small_airport,Steinasandur Airport,64.16547,-15.91334,30,EU,IS,IS-7,Kalfatellsstadhur,no,,,BISG,,,,
+30746,BISH,small_airport,Stora-Holt Airport,65.4000015258789,-21.933000564575195,100,EU,IS,IS-3,Stora-Holt,no,,,BISH,,,,
+126,BISI,medium_airport,Siglufjörður Airport,66.137847,-18.908157,10,EU,IS,IS-6,Siglufjörður,no,BISI,SIJ,BISI,,,https://en.wikipedia.org/wiki/Siglufj%C3%B6r%C3%B0ur_Airport,
+30747,BISK,small_airport,Skógasandur Airport,63.517682,-19.4925,130,EU,IS,IS-8,Skógar,no,BISK,,BISK,,,,
+30748,BISN,small_airport,Svínafell Airport,64.384723,-15.371935,60,EU,IS,IS-7,Svínafell,no,,,BISN,,,,
+30749,BISP,small_airport,Sprengisandur Airport,64.6541976928711,-18.49690055847168,2050,EU,IS,IS-8,Sprengisandur,no,,,BISP,,,,
+30750,BISR,small_airport,Stórikroppur Airport,64.632625,-21.490859,165,EU,IS,IS-3,Stórikroppur,no,BISR,,BISR,,,,
+30751,BISS,small_airport,Sandskeið Airport,64.060799,-21.574699,600,EU,IS,IS-1,Sandskeið,no,BISS,,BISS,,,,
+32415,BIST,small_airport,Stykkishólmur Airport,65.058851,-22.764616,42,EU,IS,IS-3,Stykkishólmur,no,BIST,SYK,BIST,,,https://en.wikipedia.org/wiki/Stykkish%C3%B3lmur_Airport,
+30752,BISV,small_airport,Skálavatn Airport,64.115301,-18.785153,2000,EU,IS,IS-8,Skálavatn,no,BISV,,BISV,,,,
+32436,BITE,small_airport,Þingeyri Airport,65.8703,-23.559999,65,EU,IS,IS-4,Þingeyri,no,BITE,TEY,BITE,,,https://en.wikipedia.org/wiki/%C3%9Eingeyri_Airport,Thingeyri
+30754,BITM,small_airport,Þórsmörk Airport,63.689999,-19.563101,600,EU,IS,IS-8,Þórsmörk,no,BITM,,BITM,,,,"Thórsmörk, Thorsmork"
+127,BITN,small_airport,Þórshöfn Airport,66.218459,-15.334739,65,EU,IS,IS-6,Þórshöfn,yes,BITN,THO,BITN,,,https://en.wikipedia.org/wiki/Thorshofn_Airport,Thorshofn
+30755,BITO,small_airport,Thorisos Airport,64.354373,-18.836514,1840,EU,IS,IS-8,Thorisos,no,,,BITO,,,,
+30757,BIVA,small_airport,Vatnsnes Airport,64.03309631347656,-20.651100158691406,,EU,IS,IS-8,Vatnsnes,no,,,BIVA,,,,
+44001,BIVH,small_airport,Varmahlid Airport,65.55694580078125,-19.428056716918945,27,EU,IS,IS-5,Varmahlid,no,,,BIVH,,,,
+30758,BIVI,small_airport,Vík Airport,63.4217,-18.8883,100,EU,IS,IS-8,Vík,no,BIVI,,BIVI,,,,
+128,BIVM,medium_airport,Vestmannaeyjar Airport,63.42430114746094,-20.278900146484375,326,EU,IS,IS-8,Vestmannaeyjar,no,BIVM,VEY,BIVM,,,https://en.wikipedia.org/wiki/Vestmannaeyjar_Airport,
+32593,BIVO,medium_airport,Vopnafjörður Airport,65.720596,-14.8506,16,EU,IS,IS-7,Vopnafjörður,yes,BIVO,VPN,BIVO,,,https://en.wikipedia.org/wiki/Vopnafj%C3%B6r%C3%B0ur_Airport,
+46168,BS-0001,closed,Fowl Cay Airstrip,24.2707432941,-76.5409862995,,NA,BS,BS-EX,Fowl Cay,no,,,,,,,
+46379,BS-0002,closed,Port Nelson Airstrip,23.651411,-74.845051,,NA,BS,BS-RC,Port Nelson,no,,,,,,,
+46380,BS-0003,small_airport,Cape Santa Maria Airstrip,23.649674,-75.32409,,NA,BS,BS-LI,Galliot Cay,no,MYLM,,MYLM,,,https://en.wikipedia.org/wiki/Cape_Santa_Maria_Airport,
+46381,BS-0004,small_airport,Cave Cay Airstrip,23.911301835800003,-76.27444982530001,8,NA,BS,BS-EX,Cave Cay,no,,,,,,,
+46382,BS-0005,small_airport,Farmers Cay Airstrip,23.961372,-76.326206,10,NA,BS,BS-EX,Little Farmers Cay,no,,,MYXX,,,https://en.wikipedia.org/wiki/Farmers_Cay_Airport,
+309771,BS-0006,closed,Castaway Cay (Gorda Cay) Airstrip,26.091254,-77.540721,5,NA,BS,BS-SO,Castaway Cay,no,,,,,,https://en.wikipedia.org/wiki/Castaway_Cay,"MYAG, MYAG, MYAG"
+336103,BS-0007,heliport,Big Grand Cay Heliport,27.22029,-78.31317,,NA,BS,BS-NO,Grand Cay,no,,,,,,,
+336132,BS-0008,heliport,Nassau Helicopters Heliport,25.07765,-77.33321,,NA,BS,BS-NP,Nassau,no,,,,,,,
+336133,BS-0009,closed,Andros Central / Twin Lakes Airport,24.725569,-77.987201,,NA,BS,BS-CS,Twin Lakes,no,,,,,,https://en.wikipedia.org/wiki/Andros_Central_Airport,
+337552,BS-0010,seaplane_base,Overyonder Cay Seaplane Base,24.2235,-76.48089,,NA,BS,BS-EX,Overyonder Cay,no,,,,,,,
+337553,BS-0011,seaplane_base,Little Pipe Cay Seaplane Base,24.234211,-76.500369,,NA,BS,BS-EX,Little Pipe Cay,no,,,,,,,
+341395,BS-0012,heliport,Mister Beast Island Helipad,24.22775,-77.62271,,NA,BS,BS-SA,Bastian Point Settlement,no,,,,,,,
+345269,BS-0013,closed,Soldier Cay Airstrip,24.33196,-76.5553,30,NA,BS,BS-EX,Soldier Cay,no,,,,,,,
+347596,BS-0014,heliport,Abaco Beach Resort Heliport,26.54479,-77.04516,3,NA,BS,BS-CO,Marsh Harbour,no,,,,,,,
+348917,BS-0015,closed,Wilson City Airport,26.37474,-77.00429,49,NA,BS,BS-CO,Wilson City,no,,,,,,,
+348918,BS-0016,heliport,Elbow Cay Emergency Helipad,26.54091,-76.95898,10,NA,BS,BS-CO,Elbow Cay,no,,,,,,,
+355786,BS-0017,heliport,Cargill Creek Settlement Heliport,24.49789,-77.71867,13,NA,BS,BS-CS,Cargill Creek Settlement,no,,,,,,,
+4940,BS-0018,closed,George Town Airport,23.4667,-75.7817,5,NA,BS,BS-EX,George Town,no,,,,,,https://en.wikipedia.org/wiki/George_Town_Airport,MYEG
+31987,BS-0019,closed,Cutlass Bay Airport,24.149141,-75.398,3,NA,BS,BS-CI,Cutlass Bay,no,,,,,,,MYCX
+35304,BS-0020,closed,Nassau Paradise Island Airport,25.078138,-77.298689,,NA,BS,BS-NP,Nassau,no,,,,,,,"MYPI, MYPI, PID"
+35343,BS-0021,closed,Cistern Field,25.7787,-77.885201,18,NA,BS,BS-BY,Cistern Cay,no,,,,,,https://en.wikipedia.org/wiki/Cistern_Field,"MYBT, MYX5"
+35349,BS-0022,closed,Cape Eleuthera Airport,24.7861,-76.2962,9,NA,BS,BS-SE,Cape Eleuthera,no,,,,,,https://en.wikipedia.org/wiki/Cape_Eleuthera_Airport,"CEL, MYEC, MYZ2"
+602572,BS-0023,closed,Oakes Field Airport,25.055278,-77.36259,30,NA,BS,BS-NP,Nassau,no,,,,,https://www.awm.gov.au/collection/C277945,,
+35303,BS-NSB,seaplane_base,Bimini North Seaplane Base,25.767,-79.25,,NA,BS,BS-BI,Bimini,yes,,NSB,,,,https://en.wikipedia.org/wiki/North_Bimini_Airport,
+302394,BXL,seaplane_base,Blue Lagoon Seaplane Base,-16.943,177.368,0,OC,FJ,FJ-W,Nanuya Lailai Island,no,,BXL,,,,,
+43117,CH-0001,heliport,San Vittore Heliport,46.232196,9.089497,,EU,CH,CH-GR,San Vittore,no,,,LSXV,,,https://de.wikipedia.org/wiki/Milit%C3%A4rflugplatz_San_Vittore,
+316432,CH-0002,small_airport,Croix de Coeur Altiport,46.123348,7.234131,7087,EU,CH,CH-VS,Riddes,no,LSYQ,,,,,,"Altiport de Croix de Coeur, Altiport de Verbier"
+319833,CH-0003,small_airport,Altisurface du Glacier de Prasfleuri,46.064289,7.354317,,EU,CH,CH-VS,,no,,,,,,,Prasfleuri
+320391,CH-0004,small_airport,Altiport du Glacier de Tsanfleuron,46.320653,7.23288,,EU,CH,CH-VS,Savièse,no,LSYZ,,,,,,"Tsanfleuron, Diablerets"
+324870,CH-0005,heliport,Helipad Klinik Gut (St. Moritz),46.4965,9.83847,,EU,CH,CH-GR,Sankt Moritz,no,,,,,,,
+324871,CH-0006,heliport,Helipad Station Corvatsch,46.417572,9.820629,10837,EU,CH,CH-GR,Sanedan,no,,,,,,,
+324872,CH-0007,closed,Ulrichen Air Base,46.50193,8.299415,4409,EU,CH,CH-VS,Obergoms,no,,,,,,,LSMC
+355531,CH-0008,heliport,REGA basis Erstfeld,46.83416,8.63832,,EU,CH,CH-UR,,no,,,,,,,
+513824,CH-0009,heliport,Walenstadt Hospital Heliport,47.12088,9.31007,1414,EU,CH,CH-GR,Walenstadt,no,,,,,,,
+513825,CH-0010,heliport,Biäsche Heliport,47.128198,9.095089,1395,EU,CH,CH-GL,Weesen,no,,,,,,,
+513826,CH-0011,heliport,Zürich Triemli City Hospital Heliport,47.366516,8.497469,,EU,CH,CH-ZH,Zürich,no,,,,,,,
+513827,CH-0012,heliport,Limmattal Hospital Heliport,47.393567,8.431755,,EU,CH,CH-ZH,Schlieren,no,,,,,,,
+513828,CH-0013,heliport,Zürich Waid City Hospital Heliport,47.398104,8.521438,1594,EU,CH,CH-ZH,Zürich,no,,,,,,,
+513829,CH-0014,heliport,Zurich Children's Hospital Heliport,47.372022,8.55716,,EU,CH,CH-ZH,Zürich,no,,,,,,,
+513830,CH-0015,heliport,University Hospital of Zurich Heliport,47.376917,8.551108,,EU,CH,CH-ZH,Zürich,no,,,,,,,
+513831,CH-0016,heliport,Bülach Hospital Heliport,47.521867,8.533201,,EU,CH,CH-ZH,Bülach,no,,,,,,,
+514006,CH-0017,heliport,Grabs Hospital Heliport,47.17422,9.4488,1548,EU,CH,CH-SG,Grabs,no,,,,,,,
+514017,CH-0018,heliport,Grisons Cantonal Hospital Heliport,46.864183,9.538922,2052,EU,CH,CH-GR,Chur,no,,,LSHC,LSHC,,,
+514018,CH-0019,closed,Chur Rossboden Heliport,46.84945,9.50284,1850,EU,CH,CH-GR,Chur,no,,,,,,,LSMC
+514019,CH-0020,heliport,Fideris Emergency Heliport,46.92391,9.72708,2418,EU,CH,CH-GR,Jenaz,no,,,,,,,
+514020,CH-0021,heliport,Davos Hospital Heliport,46.78764,9.81413,,EU,CH,CH-GR,Davos,no,,,,,,,
+514409,CH-0022,heliport,Tiefenau Hospital Heliport,46.97611,7.45394,1742,EU,CH,CH-BE,Bern,no,,,,,,,
+514412,CH-0023,heliport,Basel-Landschaft Cantonal Hospital Bruderholz Heliport,47.52771,7.58143,,EU,CH,CH-BL,Bruderholz,no,,,,,,,
+514413,CH-0024,heliport,Messe Basel Emergency Heliport,47.56359,7.60154,,EU,CH,CH-BS,Basel,no,,,,,,,
+514414,CH-0025,heliport,Herisau Hospital Heliport,47.38765,9.28314,2562,EU,CH,CH-AR,Herisau,no,,,,,,,
+514417,CH-0026,heliport,Appenzell Cantonal Health Center Heliport,47.33454,9.41593,2616,EU,CH,CH-AI,Appenzell,no,,,,,,,Kantonales Gesundheitszentrum Appenzell
+514418,CH-0027,heliport,Sankt Gallen Cantonal Hospital Heliport,47.43077,9.38689,,EU,CH,CH-SG,Sankt Gallen,no,,,,,,,
+514421,CH-0028,heliport,See-Spital Horgen Heliport,47.26296,8.59025,,EU,CH,CH-ZH,Horgen,no,,,,,,,
+514441,CH-0029,heliport,Uster Hospital Heliport,47.3535,8.72424,,EU,CH,CH-ZH,Uster,no,,,,,,,
+514480,CH-0030,heliport,AMEOS Hospital Einsiedeln Heliport,47.13094,8.740359,2930,EU,CH,CH-SZ,Einsiedeln,no,,,,,,,Hubschrauberlandeplatz AMEOS Spital Einsiedeln
+514482,CH-0031,heliport,Zug Cantonal Hospital Heliport,47.1941,8.51831,,EU,CH,CH-ZG,Baar,no,,,,,,,Hubschrauberlandeplatz Zuger Kantonsspital
+514484,CH-0032,heliport,Baden Cantonal Hospital Heliport,47.45567,8.27856,,EU,CH,CH-AG,Baden,no,,,,,,,
+514566,CH-0033,heliport,Winterthur Cantonal Hospital Heliport,47.50733,8.72845,,EU,CH,CH-ZH,Winterthur,no,,,,,,,Hubschrauberlandeplatz Kantonsspital Winterthur
+514580,CH-0034,heliport,Grosser Mythen Helipad,47.02987,8.68912,6178,EU,CH,CH-SZ,Schwyz,no,,,,,,,
+514660,CH-0035,heliport,Jura Hospital Delémont Heliport,47.36894,7.34014,1511,EU,CH,CH-JU,Delémont,no,,,,,,,
+514706,CH-0036,closed,Hagenbuch Airport,47.51852,8.87139,1860,EU,CH,CH-ZH,Hagenbuch,no,,,,,,,Flugplatz Hagenbuch
+514750,CH-0037,heliport,Münsterlingen Hospital Heliport,47.63033,9.23818,1355,EU,CH,CH-TG,Münsterlingen,no,,,,,,,
+514777,CH-0038,heliport,Jura Hospital Porrentruy Heliport,47.4191,7.05694,1663,EU,CH,CH-JU,Porrentruy,no,,,,,,,
+534594,CH-0039,heliport,Schaffhausen Cantonal Hospital Heliport,47.71184,8.63542,,EU,CH,CH-SH,Schaffhausen,no,,,,,,,
+534870,CH-0040,closed,Frutigen Airfield,46.58857,7.65564,2552,EU,CH,CH-BE,Frutigen,no,,,,,,,
+575543,CH-0041,closed,Basel-Sternenfeld Airport,47.55649,7.62869,890,EU,CH,CH-BL,Birsfelden,no,,,,,,,
+29501,CH-0042,closed,Interlaken Air Base,46.676601,7.87908,1893,EU,CH,CH-BE,Interlaken,no,,,,,,https://en.wikipedia.org/wiki/Interlaken_Air_Base,"LSMI, ZIN"
+29502,CH-0043,closed,Turtmann Air Base,46.304339,7.712708,,EU,CH,CH-VS,Turtmann,no,,,,,,,LSMJ
+29509,CH-0044,closed,Hasenstrick Airfield,47.279999,8.88194,2487,EU,CH,CH-ZH,Dürnten,no,,,,,http://www.hasenstrick.ch/,,"LSPK, Flugplatz Hasenstrick"
+29532,CH-0045,closed,Porrentruy Airfield,47.410599,7.05167,1427,EU,CH,CH-JU,Porrentruy,no,,,,,,,LSZY
+30389,CH-0046,closed,San Vittore Airport,46.2342,9.09417,869,EU,CH,CH-GR,San Vittore,no,,,,,,,LSXV
+30614,CH-0047,closed,Ascona Airport,46.157799,8.78194,655,EU,CH,CH-TI,Ascona,no,,,,,,,"ACO, LSZD"
+43115,CH-0048,closed,Würenlingen Heliport,47.5162,8.2379,1152,EU,CH,CH-AG,Würenlingen,no,,,,,,,LSXW
+29213,EIAB,small_airport,Abbeyshrule Aerodrome,53.591373,-7.642947,195,EU,IE,IE-LD,Abbeyshrule,no,EIAB,,EIAB,,,https://en.wikipedia.org/wiki/Abbeyshrule_Aerodrome,
+594589,EIAC,heliport,Custume Barracks Heliport,53.42408,-7.947587,135,EU,IE,IE-WH,Athlone,no,,,EIAC,,,https://en.wikipedia.org/wiki/Custume_Barracks,
+594583,EIAH,heliport,Adona Heliport,53.442752,-6.26176,220,EU,IE,IE-D,Dublin,no,EIAH,,EIAH,,,,
+30992,EIBA,small_airport,Ballyboughal Aerodrome,53.505556,-6.237778,180,EU,IE,IE-D,Fingal,no,EIBB,,EIBB,,http://www.eibb.ie,,
+517755,EIBF,small_airport,Benfield Aerodrome,53.16147,-7.26737,260,EU,IE,IE-OY,Benfield,no,,,EIBF,,,,
+29214,EIBN,small_airport,Bantry Aerodrome,51.6772,-9.487123,7,EU,IE,IE-CO,Bantry,no,EIBN,BYT,EIBN,,,https://en.wikipedia.org/wiki/Bantry_Aerodrome,Beanntraí
+29215,EIBR,small_airport,Birr Aerodrome,53.070599,-7.897468,250,EU,IE,IE-OY,Birr,no,EIBR,,EIBR,,http://www.ormandflyingclub.com/,https://en.wikipedia.org/wiki/Birr_Aerodrome,Biorra
+29216,EIBT,small_airport,Belmullet Aerodrome,54.2228012085,-10.0307998657,150,EU,IE,IE-MO,Belmullet,no,EIBT,BLY,EIBT,,,https://en.wikipedia.org/wiki/Belmullet_Aerodrome,Béal an Mhuirthead
+27309,EICA,small_airport,Connemara Regional Airport,53.23030090332031,-9.467780113220215,70,EU,IE,IE-G,Inverin,yes,EICA,NNR,EICA,,http://www.aerarannislands.ie/,https://en.wikipedia.org/wiki/Aerfort_na_Minna,"Aerfort na Minna, Indreabhán"
+594591,EICD,small_airport,Craddenstown Airfield,53.542749,-7.061153,256,EU,IE,IE-WH,Craddanstown,no,,,EICD,,,,Raharney
+2530,EICK,large_airport,Cork International Airport,51.841301,-8.49111,502,EU,IE,IE-CO,Cork,yes,EICK,ORK,EICK,,http://www.corkairport.com/,https://en.wikipedia.org/wiki/Cork_Airport,Aerfort Chorcaí
+29218,EICL,small_airport,Clonbullogue Aerodrome,53.249657,-7.122746,240,EU,IE,IE-OY,Clonbullogue,no,EICL,,EICL,,http://www.skydive.ie/about/location.html,https://en.wikipedia.org/wiki/Clonbullogue_Aerodrome,
+2531,EICM,closed,Galway Airport,53.300201,-8.94159,81,EU,IE,IE-G,Galway,no,,,,,http://www.galwayairport.com/,https://en.wikipedia.org/wiki/Galway_Airport,"GWY, EICM"
+29219,EICN,small_airport,Coonagh Aerodrome,52.6665,-8.68183,6,EU,IE,IE-LK,Limerick,no,EICN,,EICN,,,https://en.wikipedia.org/wiki/Coonagh_Aerodrome,
+2532,EIDL,medium_airport,Donegal Airport,55.0442008972168,-8.340999603271484,30,EU,IE,IE-DL,Donegal,yes,EIDL,CFN,EIDL,,http://www.donegalairport.ie/,https://en.wikipedia.org/wiki/Donegal_Airport,Gweedore
+2533,EIDW,large_airport,Dublin Airport,53.428713,-6.262121,242,EU,IE,IE-D,Dublin,yes,EIDW,DUB,EIDW,,http://www.dublinairport.com/,https://en.wikipedia.org/wiki/Dublin_Airport,Aerfort Bhaile Átha Cliath
+43999,EIER,small_airport,Erinagh Airfield,52.8125,-8.282222,155,EU,IE,IE-TA,Nenagh,no,,,EIER,,,,
+312096,EIFR,heliport,Finner Camp Heliport,54.49273,-8.24091,107,EU,IE,IE-DL,Ballyshannon,no,EIFR,,EIFR,,,https://en.wikipedia.org/wiki/Finner_Camp,
+599987,EIGM,closed,Gormanston Camp Airfield,53.645325,-6.23001,59,EU,IE,IE-MH,Gormanston,no,,,,,,https://en.wikipedia.org/wiki/Gormanston_Camp,"RAF Gormanston, EIGM"
+29906,EIGN,small_airport,Gowran Grange Aerodrome,53.1786,-6.63528,489,EU,IE,IE-KE,Swordlestown,no,,,EIGN,,,https://en.wikipedia.org/wiki/Gowran_Grange_Airfield,
+315675,EIHH,small_airport,Navan Airfield,53.695885,-6.654085,250,EU,IE,IE-MH,Navan,no,EIHH,,EIHH,,http://www.navanairfield.com/,,
+29220,EIHN,small_airport,Hacketstown Aerodrome,52.85499954223633,-6.547220230102539,610,EU,IE,IE-CW,Hacketstown,no,,,EIHN,,,,Baile Haicéid
+43996,EIIH,heliport,Midland Heliport,52.892223,-7.262778,614,EU,IE,IE-LS,Abbeyleix,no,,,EIIH,,,,"Midland Microlight Centre, Aughnacross"
+29221,EIIM,small_airport,Inishmore Aerodrome,53.1067008972168,-9.653610229492188,24,EU,IE,IE-G,Inis Mór,yes,EIIM,IOR,EIIM,,,https://en.wikipedia.org/wiki/Inishmore_Aerodrome,Aran Islands
+29222,EIIR,small_airport,Inisheer Aerodrome,53.064701,-9.5109,40,EU,IE,IE-G,Inis Oírr,yes,EIIR,INQ,EIIR,,,https://en.wikipedia.org/wiki/Inisheer_Aerodrome,Aran Islands
+29223,EIKH,small_airport,Kildare Aerodrome,53.0635986328125,-6.855279922485352,260,EU,IE,IE-KE,Kilrush,no,,,EIKH,,,,
+29224,EIKK,small_airport,Kilkenny Airport,52.65079879760742,-7.296110153198242,319,EU,IE,IE-KK,Kilkenny,no,EIKK,KKY,EIKK,,http://www.kilkennyflying-glidingclub.com/,https://en.wikipedia.org/wiki/Kilkenny_Airport,EIKL
+2534,EIKN,large_airport,Ireland West Airport Knock,53.910439,-8.817002,665,EU,IE,IE-MO,Charlestown,yes,EIKN,NOC,EIKN,,http://www.irelandwestairport.com/,https://en.wikipedia.org/wiki/Ireland_West_Airport_Knock,"Connaught, Horan International Airport"
+2535,EIKY,medium_airport,Kerry Airport,52.180901,-9.52378,112,EU,IE,IE-KY,Farranfore,yes,EIKY,KIR,EIKY,,http://www.kerryairport.ie/,https://en.wikipedia.org/wiki/Kerry_Airport,
+29225,EILT,small_airport,Letterkenny Airfield,54.951302,-7.67283,20,EU,IE,IE-DL,Letterkenny,no,EILT,,EILT,,,,
+2536,EIME,medium_airport,Casement Air Base,53.301700592,-6.451330184940001,319,EU,IE,IE-D,Baldonnel,no,,,EIME,,,https://en.wikipedia.org/wiki/Casement_Aerodrome,RAF Baldonnel
+43997,EIMH,small_airport,Athboy Airfield,53.637779,-6.878611,230,EU,IE,IE-MH,Athboy,no,,,EIMH,,https://www.ballyboyairfield.com/,https://en.wikipedia.org/wiki/Athboy_Aerodrome,
+29226,EIMN,small_airport,Inishmaan Aerodrome,53.092999,-9.56806,15,EU,IE,IE-G,Inis Meáin,yes,EIMN,IIA,EIMN,,,https://en.wikipedia.org/wiki/Inishmaan_Aerodrome,Aran Islands
+321626,EIMS,closed,Mountshannon Seaplane Base,52.9305,-8.4245,103,EU,IE,IE-CE,Mountshannon,no,,,,,http://www.harbourflights.com,,EIMS
+29228,EINC,small_airport,Newcastle Aerodrome,53.071098,-6.04528,1,EU,IE,IE-WW,Newcastle,no,,,EINC,,,https://en.wikipedia.org/wiki/Newcastle_Aerodrome,
+2537,EINN,large_airport,Shannon Airport,52.702,-8.92482,46,EU,IE,IE-CE,Shannon,yes,EINN,SNN,EINN,,http://www.shannonairport.com/,https://en.wikipedia.org/wiki/Shannon_Airport,
+29229,EIRT,small_airport,Rathcoole Aerodrome,52.105598,-8.98333,281,EU,IE,IE-CO,Rathcoole,no,,,EIRT,,,https://en.wikipedia.org/wiki/Rathcoole_Aerodrome,
+2538,EISG,medium_airport,Sligo Airport,54.280200958252,-8.5992097854614,11,EU,IE,IE-SO,Sligo,no,EISG,SXL,EISG,,http://www.sligoairport.com/,https://en.wikipedia.org/wiki/Sligo_Airport,
+29230,EISP,small_airport,Spanish Point Airfield,52.845839,-9.414876,75,EU,IE,IE-CE,Spanish Point,no,,,EISP,,,,
+525746,EISS,small_airport,Ballyhavil Farm Airfield,53.56139,-6.092778,39,EU,IE,IE-D,,no,,,EISS,,,,
+29231,EITM,small_airport,Trim Aerodrome,53.5746994019,-6.7386097908,200,EU,IE,IE-MH,Trim,no,,,EITM,,,https://en.wikipedia.org/wiki/Trim_Aerodrome,
+2539,EIWF,medium_airport,Waterford Airport,52.187199,-7.08696,119,EU,IE,IE-WD,Waterford,no,EIWF,WAT,EIWF,,http://flywaterford.com/,https://en.wikipedia.org/wiki/Waterford_Airport,
+27310,EIWT,medium_airport,Weston Airport,53.351622,-6.490357,150,EU,IE,IE-D,Leixlip,no,EIWT,,,,http://www.westonairport.com/,https://en.wikipedia.org/wiki/Weston_Airport,Dublin
+352637,FJ-0002,heliport,Vomo Heliport,-17.5014,177.27288,46,OC,FJ,FJ-W,Vomo,no,,,,,,,
+353598,FJ-0003,heliport,Matamanoa Island Heliport,-17.63799,177.06631,190,OC,FJ,FJ-W,Nadi,no,,,,,,,
+506977,FJ-0004,seaplane_base,Korolevu Seaplane Base,-18.215569,177.729767,,OC,FJ,FJ-W,Korolevu,no,,KVU,,,,,
+32567,FJ-0005,closed,Vatukoula Airport,-17.499603,177.863075,156,OC,FJ,FJ-W,Vatukoula,no,,,,,,,"NFNV, NFNV, VAU"
+45040,FJ-0006,closed,Biaugunu Airport,-16.4493799329,179.740104675,32,OC,FJ,FJ-N,"Saqani, Cakaudrove",no,,,,,,,"Saqani Airport, NFBG, AQS"
+315553,FJ-0007,closed,Bui-Dama Airport,-16.8598,178.6232,90,OC,FJ,FJ-N,Bua,no,,,,,,,"Ndalomo, NFNU, BVF"
+316560,FJ-0008,closed,Natadola Airport,-18.0677,177.315,12,OC,FJ,FJ-W,Mbatiri,no,,,,,,,"NTA, NTA"
+315385,FYAA,small_airport,Ai-Ais Airport,-27.995,17.5966,2000,AF,NA,NA-KA,Ai-Ais,no,FYAA,AIW,FYAA,,,,
+29539,FYAB,small_airport,Aroab B Airport,-26.7761,19.633101,3235,AF,NA,NA-KA,Aroab,no,FYAB,,FYAB,,,,
+602490,FYAD,small_airport,Aandster Airstrip,-25.355245,16.105086,3312,AF,NA,NA-HA,Aandster,no,FYAD,,FYAD,,,,
+602493,FYAH,small_airport,Okombahe Airfield,-21.296165,15.396506,3321,AF,NA,NA-ER,Okombahe,no,FYAH,,FYAH,,,,
+602495,FYAI,small_airport,Ameib Ranch Airstrip,-21.818012,15.620645,,AF,NA,NA-ER,,no,FYAI,,FYAI,,,,
+315405,FYAK,small_airport,Aussenkehr Airport,-28.4587,17.4645,970,AF,NA,NA-KA,Aussenkehr,no,FYAK,,FYAK,,,,
+29534,FYAM,small_airport,Aminuis Airstrip,-23.6558,19.3517,4012,AF,NA,NA-OH,Aminuis,no,FYAM,,FYAM,,,,
+3024,FYAR,medium_airport,Arandis Airport,-22.461875,14.979322,1905,AF,NA,NA-ER,Arandis,no,FYAR,ADI,FYAR,,,https://en.wikipedia.org/wiki/Arandis_Airport,
+29541,FYAS,small_airport,Aus Airport,-26.668127,16.29312,4856,AF,NA,NA-KA,Aus,no,FYAS,,FYAS,,,https://de.wikipedia.org/wiki/Flugplatz_Aus,
+602496,FYAT,small_airport,Autabib Airfield,-23.009534,17.686425,4836,AF,NA,NA-KH,Autabib,no,FYAT,,FYAT,,,,
+29667,FYAV,small_airport,Ariamsvlei Airport,-28.127166,19.837872,2549,AF,NA,NA-KA,Ariamsvlei,no,FYAV,,FYAV,,,,Ariamsvley
+29698,FYBC,small_airport,Bethanien Airport,-26.5448,17.1816,3260,AF,NA,NA-KA,Bethanien,no,FYBC,,FYBC,,,https://en.wikipedia.org/wiki/Bethanien_Airport,
+602499,FYBE,small_airport,Betesda Airstrip,-24.618554,15.997697,3056,AF,NA,NA-HA,,no,FYBE,,FYBE,,,,
+602501,FYBI,small_airport,Arabi Hunting Farm Airfield,-26.391909,19.68725,3108,AF,NA,NA-KA,,no,FYBI,,FYBI,,,,
+29545,FYBJ,small_airport,Bitterwasser Lodge & Flying Club Airfield,-23.875,17.9911,4167,AF,NA,NA-HA,Bitterwasser,no,FYBJ,,FYBJ,,http://www.bitterwasser.com,http://de.wikipedia.org/wiki/Flugplatz_Bitterwasser,
+602502,FYBM,small_airport,B2Gold Otjikoto Mine Airport,-19.992261,17.127671,4998,AF,NA,NA-OD,Otjikoto,no,FYBM,,FYBM,,https://www.b2gold.com/operations-projects/producing/otjikoto-mine-namibia/default.aspx,,
+602504,FYBO,small_airport,Blumfelde Airfield,-23.549891,18.323268,4253,AF,NA,NA-HA,Blumfelde,no,FYBO,,FYBO,,,,
+602505,FYBR,small_airport,Berseba Airfield,-25.982345,17.839329,3038,AF,NA,NA-KA,Berseba,no,FYBR,,FYBR,,,,
+606497,FYBW,closed,Bwabwata Airstrip,-17.819553,22.56441,3286,AF,NA,NA-CA,Bwabwata,no,,,,,,,FYBW
+606499,FYBY,small_airport,Byseewah Airstrip,-19.607944,15.430402,4059,AF,NA,NA-KU,Byseewah,no,FYBY,,FYBY,,,,
+606500,FYCC,small_airport,Cape Cross Airstrip.,-21.762412,13.9912,31,AF,NA,NA-ER,Cape Cross,no,FYCC,,FYCC,,,,
+606503,FYCV,small_airport,Cordova Airstrip,-21.733142,18.521281,,AF,NA,NA-OH,,no,FYCV,,FYCV,,,,
+606504,FYDC,small_airport,Damaraland Wilderness Camp Airstrip,-20.431705,14.127124,1604,AF,NA,NA-KU,,no,FYDC,,FYDC,,,,
+345673,FYDN,small_airport,Doro Nawas Airstrip,-20.451007,14.287337,1525,AF,NA,NA-KU,,no,FYDN,,FYDN,,,,
+606512,FYEA,small_airport,Etendeka Airstrip,-19.803039,13.928163,3246,AF,NA,NA-KU,,no,FYEA,,FYEA,,,,
+602863,FYEF,small_airport,Epupa Falls Airstrip.,-17.029332,13.210312,2549,AF,NA,NA-KU,Omuhandja,no,FYEF,,FYEF,,,,
+602864,FYEG,small_airport,Erongo Mountain Ombu Airstrip,-21.667778,15.671146,4498,AF,NA,NA-ER,Ombu,no,FYEG,,FYEG,,,,
+29853,FYEK,small_airport,Epukiro Airport,-21.786699,19.1061,4892,AF,NA,NA-OH,Epukiro,no,FYEK,,FYEK,,,,
+606505,FYEM,small_airport,Emeritus (Onanis) Airstrip,-22.892724,15.701427,3785,AF,NA,NA-ER,,no,FYEM,,FYEM,,,,
+3025,FYEN,small_airport,Eenhana Airport,-17.483,16.322001,3660,AF,NA,NA-OW,Eenhana,no,FYEN,,FYEN,,,https://en.wikipedia.org/wiki/Eenhana_Airport,
+606506,FYEP,small_airport,Epacha Airport,-19.42956,15.676921,,AF,NA,NA-KU,,no,FYEP,,FYEP,,,,
+606509,FYER,small_airport,Ermo Game Farm Airstrip,-19.296402,14.561886,4180,AF,NA,NA-KU,,no,FYER,,FYER,,,,
+606511,FYET,small_airport,Etusis Lodge Airport,-22.179404,15.755858,,AF,NA,NA-ER,,no,FYET,,FYET,,,,
+29555,FYGB,small_airport,Gobabis Airport,-22.5044,18.973101,4731,AF,NA,NA-OH,Gobabis,no,FYGB,GOG,FYGB,,,https://en.wikipedia.org/wiki/Gobabis_Airport,
+29556,FYGC,small_airport,Gochas Airstrip,-24.8564,18.817801,3714,AF,NA,NA-HA,Gochas,no,FYGC,,FYGC,,,,
+3026,FYGF,medium_airport,Grootfontein Airport,-19.6022,18.1227,4636,AF,NA,NA-OD,Grootfontein,no,FYGF,GFY,FYGF,,,https://en.wikipedia.org/wiki/Grootfontein_Air_Force_Base,
+28486,FYGK,small_airport,Farm Whitwater East Landing Strip,-24.629999,15.9392,857,AF,NA,NA-HA,Desert Homestead,no,FYGK,,FYGK,,,,Geluk Kuala Lodge
+29603,FYGL,small_airport,Omaruru Game Lodge Airport,-21.326099,16.089399,4226,AF,NA,NA-ER,Omaruru,no,,,FYGL,,,https://de.wikipedia.org/wiki/Omaruru_Game_Lodge_Airport,
+342730,FYGO,small_airport,Gobabeb Airfield,-23.5443,15.04492,1381,AF,NA,NA-ER,Gobabeb,no,FYGO,,FYGO,,,,
+606513,FYGT,small_airport,Gross Tsaub Airstrip,-20.027908,15.066459,3723,AF,NA,NA-KU,,no,FYGT,,FYGT,,,,
+29911,FYGV,small_airport,Gravenstein Prv Airport,-23.4589,17.497801,4370,AF,NA,NA-KH,,no,FYGV,,FYGV,,,,
+29944,FYHH,small_airport,Helmeringhausen Airport,-25.863598,16.816362,4603,AF,NA,NA-KA,Helmeringhausen,no,,,FYHH,,,,Helmering
+312717,FYHI,small_airport,Halali Airport,-19.0285,16.4585,3639,AF,NA,NA-OT,Halali,yes,FYHI,HAL,FYHI,,,https://en.wikipedia.org/wiki/Halali_Airport,
+340282,FYHN,small_airport,Henties Bay Airport,-22.10345,14.3025,,AF,NA,NA-ER,Henties Bay,no,,,FYHN,,,,
+345677,FYHO,small_airport,Hoanib Airstrip,-19.3864,13.1327,936,AF,NA,NA-KU,,no,,,FYHO,,,,
+29951,FYHS,small_airport,Hobas Airport,-27.624399185180664,17.693300247192383,2313,AF,NA,NA-KA,Hobas,no,,,FYHS,,,,
+345671,FYHV,small_airport,Hartmann Valley Airstrip,-17.377134,12.254745,2045,AF,NA,NA-KU,Otjinhungwa,no,FYHV,,FYHV,,,,
+29562,FYIA,small_airport,Intu Africa Pan Airport,-24.088300704956055,17.95170021057129,4012,AF,NA,NA-HA,,no,,,FYIA,,,,
+29571,FYKA,small_airport,Karibib Airport,-21.847799,15.9028,3829,AF,NA,NA-ER,Karibib,no,FYKA,,FYKA,,,https://en.wikipedia.org/wiki/Karibib_Air_Force_Base,
+312737,FYKB,small_airport,Karasburg Airport,-28.0297,18.7385,3275,AF,NA,NA-KA,Karasburg,no,FYKB,KAS,FYKB,,,https://en.wikipedia.org/wiki/Karasburg_Airport,
+29566,FYKD,small_airport,Kalkfeld Airport,-20.901399612426758,16.207799911499023,5059,AF,NA,NA-OD,Kalkfeld,no,,,FYKD,,,,
+29565,FYKE,small_airport,Kalahari Game Lodge Airport,-25.651100158691406,19.87809944152832,3182,AF,NA,NA-HA,,no,,,FYKE,,,,
+29568,FYKJ,small_airport,Kamanjab Airport,-19.520599,14.8233,4259,AF,NA,NA-KU,Kamanjab,no,FYKJ,,FYKJ,,,https://en.wikipedia.org/wiki/Kamanjab_Airport,
+3027,FYKM,medium_airport,Katima Mulilo Airport,-17.634258,24.176688,3144,AF,NA,NA-CA,Mpacha,yes,FYKM,MPA,FYKM,,,https://en.wikipedia.org/wiki/Katima_Mulilo_Airport,FYMP
+345674,FYKN,small_airport,Okonjima Airport,-20.866986,16.639363,5357,AF,NA,NA-OD,,no,FYKN,,FYKN,,,,
+602671,FYKR,small_airport,Okorusu Mine Airstrip,-20.062512,16.725565,4613,AF,NA,NA-OD,Okorusu Mine,no,FYKR,,FYKR,,,,
+3028,FYKT,medium_airport,Keetmanshoop Airport,-26.539801,18.111401,3506,AF,NA,NA-KA,Keetmanshoop,no,FYKT,KMP,FYKT,,,https://en.wikipedia.org/wiki/Keetmanshoop_Airport,
+602672,FYKU,small_airport,Kuidas Airstrip,-20.650026,13.860082,800,AF,NA,NA-KU,Torra Conservancy,no,FYKU,,FYKU,,,,
+602673,FYKY,small_airport,Uitkyk Airport,-25.122049,16.265716,4040,AF,NA,NA-HA,Uitkyk,no,FYKY,,FYKY,,,,Nubib Guest Farm
+602674,FYKZ,small_airport,Kuzikus Airstrip,-23.229516,18.3867,4417,AF,NA,NA-OH,Kuzikus,no,FYKZ,,FYKZ,,https://www.kuzikus-namibia.de/en/lodge,,
+602675,FYLO,small_airport,Lodge Okajo Airstrip,-21.727778,16.195833,4206,AF,NA,NA-ER,Okajo Safari Lodge,no,FYLO,,FYLO,,,,
+602676,FYLR,small_airport,La Rochelle Airfield,-18.978958,17.86126,3873,AF,NA,NA-OT,Tsumeb,no,FYLR,,FYLR,,https://larochellelodge.com/,,
+29579,FYLS,small_airport,Lianshulu Lodge Airstrip,-18.116495,23.39346,3143,AF,NA,NA-CA,Muneambuanas,no,FYLS,LHU,FYLS,,,,Muneambuanas
+602679,FYLW,small_airport,Langverwacht Airstrip,-25.000236,18.532866,3786,AF,NA,NA-HA,Langverwacht,no,FYLW,,FYLW,,,,
+3029,FYLZ,medium_airport,Luderitz Airport,-26.687400817871094,15.242899894714355,457,AF,NA,NA-KA,Luderitz,yes,FYLZ,LUD,FYLZ,,,https://en.wikipedia.org/wiki/L%C3%BCderitz_Airport,
+31297,FYMB,small_airport,Meob Bay Landing Site,-24.617235,14.697224,20,AF,NA,NA-HA,Meob Bay,no,,,FYMB,,,,
+29592,FYME,small_airport,Mount Etjo Airport,-21.0233001709,16.4528007507,5000,AF,NA,NA-OD,Mount Etjo Safari Lodge,no,FYME,MJO,FYME,,,https://en.wikipedia.org/wiki/Mount_Etjo_Airport,
+314120,FYMG,small_airport,Midgard Airport,-22.0106,17.37,5125,AF,NA,NA-OD,Midgard,no,FYMG,MQG,FYMG,,,,
+29587,FYMH,small_airport,Maltahoehe Airstrip,-24.770477,16.977822,4511,AF,NA,NA-HA,Maltahoehe,no,FYMH,,FYMH,,,,Maltahohe
+602683,FYMI,small_airport,Mile 72 Airfield,-21.870352,14.079146,51,AF,NA,NA-ER,Myl 72,no,FYMI,,FYMI,,,,
+602684,FYMK,small_airport,Kunene Mouth Airstrip,-17.270771,11.762853,15,AF,NA,NA-KU,Skeleton Coast,no,FYMK,,FYMK,,,,
+3030,FYML,medium_airport,Mariental Airport,-24.6054,17.9254,3650,AF,NA,NA-HA,Mariental,no,FYML,,FYML,,,https://en.wikipedia.org/wiki/Mariental_Airport,
+602685,FYMM,small_airport,Omatako Hunting Airstrip,-21.542781,16.798682,4848,AF,NA,NA-OD,Omatako Ranch,no,FYMM,,FYMM,,,,
+29590,FYMO,small_airport,Mokuti Lodge Airport,-18.812799,17.059401,3665,AF,NA,NA-OT,Mokuti Lodge,no,FYMO,OKU,FYMO,,,https://en.wikipedia.org/wiki/Mokuti_Lodge_Airport,
+345675,FYMW,small_airport,Moewe Bay Airport,-19.389049,12.743769,30,AF,NA,NA-KU,,no,FYMW,,FYMW,,,,
+29596,FYNA,small_airport,Namutoni Airport,-18.8064,16.9272,3579,AF,NA,NA-OT,Namutoni,no,FYNA,NNI,FYNA,,,https://en.wikipedia.org/wiki/Namutoni_Airport,
+326993,FYNG,small_airport,Ongava Lodge Airstrip,-19.328533,15.915003,3740,AF,NA,NA-KU,Ombika,yes,FYNG,,FYNG,,https://www.ongava.com/information,,OGV
+3031,FYOA,medium_airport,Ondangwa Airport,-17.878201,15.9526,3599,AF,NA,NA-ON,Ondangwa,yes,FYOA,OND,FYOA,,,https://en.wikipedia.org/wiki/Ondangwa_Airport,
+29605,FYOE,small_airport,Omega Airport,-18.0303,22.189699,3346,AF,NA,NA-KE,Omega,no,FYOE,OMG,FYOE,,,https://en.wikipedia.org/wiki/Omega_Airport,
+3032,FYOG,medium_airport,Oranjemund Airport,-28.585318,16.44638,14,AF,NA,NA-KA,Oranjemund,yes,FYOG,OMD,FYOG,,,https://en.wikipedia.org/wiki/Oranjemund_Airport,
+324059,FYOH,small_airport,Okahao Airport,-17.881137,15.076249,,AF,NA,NA-OS,Okahao,no,FYOH,,FYOH,,,,
+29611,FYOJ,small_airport,Outjo Airport,-20.0753,16.124701,4334,AF,NA,NA-KU,Outjo,no,FYOJ,,FYOJ,,,https://en.wikipedia.org/wiki/Outjo_Airport,
+29602,FYOM,small_airport,Omaruru Airport,-21.415000915527344,15.93809986114502,3993,AF,NA,NA-ER,Omaruru,no,,,FYOM,,,,
+29599,FYON,small_airport,Okahandja Airstrip,-22.013900756835938,16.897499084472656,4321,AF,NA,NA-OD,Okahandja,no,,,FYON,,,,
+29600,FYOO,small_airport,Okaukuejo Airport,-19.1492,15.9119,3911,AF,NA,NA-KU,Okaukuejo,no,FYOO,OKF,FYOO,,,https://en.wikipedia.org/wiki/Okaukuejo_Airport,
+318394,FYOP,small_airport,Opuwa Airport,-18.056022,13.852061,3770,AF,NA,NA-KU,Opuwa,no,FYOP,OPW,FYOP,,,https://en.wikipedia.org/wiki/Opuwa_Airport,
+315376,FYOS,small_airport,Oshakati Airport,-17.797,15.6993,3616,AF,NA,NA-ON,Oshakati,no,FYOS,OHI,FYOS,,,https://en.wikipedia.org/wiki/Oshakati_Airport,
+29608,FYOU,small_airport,Operet Airport,-18.609399795532227,17.149700164794922,3625,AF,NA,NA-OT,Operet,no,,,FYOU,,,,
+29610,FYOW,small_airport,Otjiwarongo Airport,-20.433012,16.660801,4859,AF,NA,NA-OD,Otjiwarongo,no,FYOW,OTJ,FYOW,,,https://en.wikipedia.org/wiki/Otjiwarongo_Airport,
+29612,FYPO,small_airport,Pokweni Glider Airport,-23.649999618530273,17.729999542236328,4177,AF,NA,NA-HA,,no,,,FYPO,,,,
+3033,FYRC,small_airport,Ruacana Airport,-17.420601,14.3717,3765,AF,NA,NA-KU,Ruacana,no,FYRC,,FYRC,,,https://en.wikipedia.org/wiki/Ruacana_Airport,
+30316,FYRR,small_airport,Rag Rock Airport,-20.536484,14.428286,1923,AF,NA,NA-KU,Twyfelfontein,no,,,FYRR,,,,Camp Kipwe
+3035,FYRU,medium_airport,Rundu Airport,-17.956499,19.7194,3627,AF,NA,NA-KE,Rundu,yes,FYRU,NDU,FYRU,,,"http://ourairports.com/airports/FYRU/#lat=-17.956499099731445,lon=19.71940040588379,zoom=13,type=Satellite,airport=FYRU",
+29620,FYSA,small_airport,Skorpion Mine Airport,-27.8764,16.6478,1870,AF,NA,NA-KA,Rosh Pinah,no,FYSA,RHN,FYSA,,,https://de.wikipedia.org/wiki/Flugplatz_Skorpion-Mine,
+345672,FYSF,small_airport,Sesfontein Airport,-19.10185,13.64785,1800,AF,NA,NA-KU,,no,,,FYSF,,,,
+29623,FYSL,small_airport,Sossusvlei Mountain Lodge Airport,-24.803301,15.8911,2844,AF,NA,NA-HA,Sossusvlei Desert Lodge,no,FYSL,,FYSL,,,,
+29627,FYSM,small_airport,Swakopmund Municipal Aerodrome,-22.6619,14.5681,207,AF,NA,NA-ER,Swakopmund,no,FYSM,SWP,FYSM,,,https://en.wikipedia.org/wiki/Swakopmund_Airport,
+29609,FYSN,small_airport,Osona Airstrip,-22.107799530029297,16.979700088500977,4449,AF,NA,NA-OD,Osona,no,,,FYSN,,,,
+29621,FYSO,small_airport,Solitaire Airport,-23.900800704956055,16.00469970703125,3488,AF,NA,NA-KH,Solitaire,no,,,FYSO,,,,
+29624,FYSP,small_airport,Stampriet Pan Airport,-24.35219955444336,18.433300018310547,3819,AF,NA,NA-HA,Stampriet,no,,,FYSP,,,,
+29619,FYSS,small_airport,Sesriem Airport,-24.5128,15.7467,2454,AF,NA,NA-HA,Sesriem,no,FYSS,SZM,FYSS,,,,
+29626,FYST,small_airport,Strate Airport,-23.96780014038086,18.548900604248047,4019,AF,NA,NA-HA,,no,,,FYST,,,,
+309424,FYTE,small_airport,Terrace Bay Airport,-19.972112,13.025486,32,AF,NA,NA-KU,Terrace Bay,no,FYTE,TCY,FYTE,,,,Com Field 2
+595415,FYTF,medium_airport,Twyfelfontein Airport,-20.54424,14.35879,1772,AF,NA,NA-KU,Twyfelfontein,yes,FYTF,,FYTF,,,,
+29630,FYTK,small_airport,Tsumkwe Airport,-19.584999,20.452801,3780,AF,NA,NA-OD,Tsumkwe,no,FYTK,,FYTK,,,https://en.wikipedia.org/wiki/Tsumkwe_Airport,
+3036,FYTM,medium_airport,Tsumeb Airport,-19.262079,17.732509,4353,AF,NA,NA-OT,Tsumeb,no,FYTM,TSB,FYTM,,,https://en.wikipedia.org/wiki/Tsumeb_Airport,
+29631,FYUS,small_airport,Uis Mine Airport,-21.230032,14.866888,2644,AF,NA,NA-ER,Uis,no,FYUS,,FYUS,,,,
+527623,FYVF,small_airport,Veronica Gliding Center,-23.433285,18.269556,4347,AF,NA,NA-KH,Veronica,no,,,FYVF,,https://www.veronica-flying.de/,,Veronica Flying
+3037,FYWB,large_airport,Walvis Bay International Airport,-22.979332,14.647102,299,AF,NA,NA-ER,Walvis Bay(Rooikop),yes,FYWB,WVB,FYWB,,https://www.airports.com.na/airports/overview/44/,https://en.wikipedia.org/wiki/Walvis_Bay_Airport,SAAFB Rooikop
+29638,FYWD,small_airport,Wolwedans Airport,-25.116899490356445,16.000600814819336,3271,AF,NA,NA-HA,,no,,,FYWD,,,,
+3038,FYWE,medium_airport,Eros Airport,-22.60492,17.079002,5575,AF,NA,NA-KH,Windhoek,yes,FYWE,ERS,FYWE,,,https://en.wikipedia.org/wiki/Eros_Airport,
+3039,FYWH,large_airport,Hosea Kutako International Airport,-22.4799,17.4709,5640,AF,NA,NA-KH,Windhoek,yes,FYWH,WDH,FYWH,,http://airports.com.na/,https://en.wikipedia.org/wiki/Windhoek_Hosea_Kutako_International_Airport,J.G. Strijdom Airport
+29635,FYWI,small_airport,Witvlei Airport,-22.40530014038086,18.459199905395508,4800,AF,NA,NA-OH,Witvlei,no,,,FYWI,,,,
+602690,FYWL,small_airport,Wabi Lodge Airstrip,-20.330422,17.535482,4595,AF,NA,NA-OD,Wabi Game Lodge,no,FYWL,,FYWL,,,,
+602689,FYWN,small_airport,Waterberg Wilderness Airstrip,-20.486877,17.313874,4604,AF,NA,NA-OD,Waterberg Wilderness Lodge,no,FYWN,,FYWN,,,,
+29548,FYXX,small_airport,Canon Lodge Airport,-27.659700393676758,17.837799072265625,3058,AF,NA,NA-KA,,no,,,FYXX,,,,
+602688,FYZR,small_airport,Zebra River Lodge Airstrip,-24.524926,16.297041,4305,AF,NA,NA-HA,,no,FYZR,,FYZR,,,,
+505155,GB-1054,small_airport,Greaghlough Airstrip,53.85961,-6.9959,,EU,IE,IE-CN,,no,,,,,,,
+316000,IE-0001,small_airport,Brittas House Airstrip,52.603908,-8.417588,,EU,IE,IE-TA,Brittas,no,,,,,,,
+508384,IE-0002,small_airport,Lyons Estate Private Airstrip,53.296767,-6.543199,259,EU,IE,IE-KE,Celbridge,no,,,,,,,
+308317,IE-0003,closed,Mallow International Airport,52.131802,-8.68804,,EU,IE,IE-CO,Mallow,no,,,,,,,
+316745,IE-0004,small_airport,Dolly's Grove Airfield,53.422468,-6.546232,256,EU,IE,IE-MH,Staffordstown,no,EIDG,,EIDG,,,,
+317046,IE-0005,small_airport,Eyne Airfield,53.082764,-7.277601,265,EU,IE,IE-LS,Eyne,no,,,,,,,Ridge Aviation
+317525,IE-0006,closed,Clifden Alcock & Brown Airport,53.54106,-10.08394,,EU,IE,IE-G,Laghtanabba,no,,,,,,https://en.wikipedia.org/wiki/Clifden#Airport,"EICD, EICD"
+317526,IE-0007,closed,Inishbofin Airfield,53.6196,-10.21085,,EU,IE,IE-G,Middlequarter,no,,,,,,,EIIB
+319345,IE-0008,small_airport,Lough Conn Airstrip,54.044059,-9.216109,,EU,IE,IE-MO,Cloghans,no,,,,,,,
+320225,IE-0009,closed,Dowth Hall Airfield,53.709054,-6.438029,,EU,IE,IE-MH,Dowth,no,,,,,,,
+320368,IE-0010,small_airport,ILAS Wexford Airfield,52.2981,-6.68194,125,EU,IE,IE-WX,Taghmon,no,,,EIIF,,,,"Irish Light Aviation Society, Taghmon"
+320593,IE-0011,small_airport,Limetree Airfield,53.1155,-7.2443,210,EU,IE,IE-LS,Limetree,no,,,,,,,
+320772,IE-0012,closed,Ballinvally Farm Airstrip,52.570456,-6.318448,200,EU,IE,IE-WX,Court,no,,,,,,,
+321136,IE-0013,small_airport,Ashfield - Russell's field UL,54.989617,-7.738113,,EU,IE,IE-DL,Coolboy Little,no,,,,,,,
+321137,IE-0014,small_airport,Finn Valley Airfield UL,54.846529,-7.658548,,EU,IE,IE-DL,Carrickbrack,no,,,,,http://www.finnvalleyflyingclub.com,,
+321138,IE-0015,small_airport,Ruskey Airstrip,54.8405299,-7.6547115,,EU,IE,IE-DL,,no,,,,,http://www.RuskeyAirfield.com,,
+321139,IE-0016,small_airport,Drumavish Airstrip,54.78812,-7.724356,,EU,IE,IE-DL,,no,,,,,,,
+321140,IE-0017,small_airport,Coulters Airstrip,54.82439,-7.62959,,EU,IE,IE-DL,Carnowen,no,,,,,,,
+321161,IE-0018,small_airport,Abbeyfeale Airfield,52.395797,-9.34006,300,EU,IE,IE-KY,Abbeyfeale,no,,,EIRE,,,https://en.wikipedia.org/wiki/Abbeyfeale_Aerodrome,
+321162,IE-0019,small_airport,Ballyjamesduff Airstrip,53.864439,-7.214957,,EU,IE,IE-CN,Ballyjamesduff,no,,,,,,,
+321181,IE-0020,small_airport,Tibohine Airfield,53.884757,-8.488176,,EU,IE,IE-RN,Tibohine,no,,,EITB,,,,
+321197,IE-0021,small_airport,Eniskeane Airfield,51.737526,-8.863843,98,EU,IE,IE-CO,Eniskeane,no,,,,,,,
+321226,IE-0022,closed,Morriscastle Airstrip,52.516621,-6.26371,,EU,IE,IE-WX,Morriscastle,no,,,,,,,
+321275,IE-0023,small_airport,Ardfert Airstrip,52.34653,-9.76285,,EU,IE,IE-KY,Ardfert,no,,,,,,,
+321314,IE-0024,small_airport,Killamaster Airstrip,52.866546,-6.810249,,EU,IE,IE-CW,Killamaster,no,,,,,,,
+321320,IE-0025,small_airport,The Forge Airstrip,52.81052,-8.13732,,EU,IE,IE-TA,Nenagh,no,,,,,,,
+321342,IE-0026,small_airport,Ballina Airfield,54.089209,-9.160676,,EU,IE,IE-MO,Ballina,no,,,,,,,
+321343,IE-0027,small_airport,Allenwood Airstrip,53.267785,-6.839772,,EU,IE,IE-KE,Robertstown,no,,,,,,,
+321344,IE-0028,small_airport,Ballyboe Airstrip,52.383923,-7.618068,,EU,IE,IE-TA,Gammonsfield,no,,,,,,,
+321350,IE-0029,small_airport,Borris-in-Ossory Airstrip,52.92613,-7.65352,,EU,IE,IE-LS,Borris-in-Ossory,no,,,,,,,
+321351,IE-0030,small_airport,Bunnyconnellan Airstrip,54.094487,-9.034681,,EU,IE,IE-MO,Bunnyconnellan,no,,,,,,,
+321414,IE-0031,small_airport,Granard Airfield,53.74978,-7.53327,,EU,IE,IE-LD,Granard,no,,,,,,,
+321415,IE-0032,small_airport,Gowran Airstrip,52.64263,-7.12033,,EU,IE,IE-KK,Gowran,no,,,,,,,Rathcast
+321482,IE-0033,small_airport,Stradbally Airstrip,53.04556,-7.163937,,EU,IE,IE-LS,Stradbally,no,,,,,,,
+321483,IE-0034,small_airport,Ballyvalloo Airstrip,52.414439,-6.363058,,EU,IE,IE-WX,Enniscorthy,no,,,,,,,
+321540,IE-0035,small_airport,Taggarts Airstrip,53.44808,-7.04839,243,EU,IE,IE-MH,Clonard,no,,,,,,,
+321541,IE-0036,small_airport,Spollens Airstrip,53.2934,-7.530334,,EU,IE,IE-OY,Tullamore,no,,,,,,,Silverbrook Airfield
+321594,IE-0037,small_airport,Gay Tracy Airstrip,52.991607,-7.892731,230,EU,IE,IE-OY,Brosna,no,,,,,,,
+321596,IE-0038,small_airport,O'Loughlin Airstrip,53.17023,-7.019048,260,EU,IE,IE-KE,Monasterevin,no,,,,,,,
+321598,IE-0039,small_airport,Crossmolina Airstrip,54.134279,-9.366467,,EU,IE,IE-MO,Crossmolina,no,,,,,,,
+321611,IE-0040,small_airport,Dorans Airstrip,53.51968,-7.67858,,EU,IE,IE-WH,Shinglis,no,,,,,,,
+321685,IE-0041,small_airport,Warrens Airstrip,52.640212,-6.298816,,EU,IE,IE-WX,Gorey,no,,,,,,,
+321723,IE-0042,small_airport,Laytown Airstrip,53.690727,-6.272178,,EU,IE,IE-MH,Sevitsland,no,,,,,,,
+321724,IE-0043,small_airport,Whites Airstrip,53.66317,-8.63488,,EU,IE,IE-G,Ballymaglancy,no,,,,,,,
+321832,IE-0044,small_airport,Ballyvarry Airstrip,53.892707,-9.122479,,EU,IE,IE-MO,Loughkeeran,no,,,,,,,
+321836,IE-0045,small_airport,Maganey Airstrip,52.898174,-6.928672,,EU,IE,IE-KE,Maganey Lower,no,,,,,,,
+321990,IE-0046,small_airport,Clonakilty Airstrip,51.6258872,-8.916197,,EU,IE,IE-CO,,no,,,,,,,
+322003,IE-0047,small_airport,Fethard Airstrip,52.471738,-7.734409,,EU,IE,IE-TA,Fethard,no,,,,,,,
+322072,IE-0048,small_airport,Camus Airstrip,53.17147,-8.11363,108,EU,IE,IE-G,Friarsland,no,,,,,,,
+322163,IE-0049,small_airport,Millicent Airfield,53.271783,-6.68574,,EU,IE,IE-KE,Millicent,no,,,,,,,
+322164,IE-0050,small_airport,Mullingar-Milltownpass Airfield,53.452082,-7.237543,281,EU,IE,IE-WH,Milltownpass,no,,,EIMP,,,,
+322258,IE-0051,small_airport,Carrigart Airstrip,55.161563,-7.710258,,EU,IE,IE-DL,Devlinmore,no,,,,,,,John Parke
+324511,IE-0052,small_airport,Lough Sheelin Airstrip,53.7964,-7.28455,,EU,IE,IE-CN,Aghnaskeagh,no,,,,,,,
+333195,IE-0053,small_airport,Carstown Ultralight Airstrip,53.7668,-6.3257,,EU,IE,IE-MH,Ballymakenny,no,,,,,,,
+333196,IE-0054,small_airport,Craughwell Airfield,53.2461,-8.688,,EU,IE,IE-G,Ballynageeragh,no,,,,,,,
+333197,IE-0055,heliport,Knocksedan Heliport,53.4543,-6.2656,,EU,IE,IE-D,"Knocksedan, Dublin",no,,,,,https://irishhelicopters.com,,
+333212,IE-0056,small_airport,Cregboy Airstrip,53.329,-8.9605,,EU,IE,IE-G,Cregboy,no,,,,,,,
+333213,IE-0057,small_airport,Ellistown Airstrip,53.5364,-6.2593,,EU,IE,IE-D,Ballyboughal,no,,,,,,,
+333217,IE-0058,heliport,Citywest Heliport,53.2856,-6.4456,,EU,IE,IE-D,Dublin,no,,,,,,,
+333219,IE-0059,small_airport,Kilbrook Airstrip,53.423,-6.7785,,EU,IE,IE-KE,Kilbrook,no,,,,,,,
+333220,IE-0060,small_airport,Dunslaughlin Airstrip,53.5192,-6.6001,,EU,IE,IE-MH,Moorestown,no,,,,,,,
+333221,IE-0061,small_airport,Moyglare Airfield,53.4044,-6.6362,,EU,IE,IE-MH,Moyglare,no,,,,,,,Newtownmoyaghy UL
+333223,IE-0062,small_airport,Pallas West Airstrip,52.8601,-8.0498,,EU,IE,IE-TA,Toomyvara,no,,,,,,,
+333395,IE-0063,small_airport,Lickfinn Airstrip,52.591353,-7.643436,,EU,IE,IE-TA,Killenaule,no,,,,,,,
+341233,IE-0064,heliport,Tory Island Helistrip,55.26521,-8.23405,,EU,IE,IE-DL,,no,,,,,,,
+342612,IE-0065,small_airport,Tobertaskin Airstrip,53.60988,-6.26595,,EU,IE,IE-D,Grangemount,no,,,,,,,
+343905,IE-0066,heliport,Skellig Michael Heliport,51.77029,-10.53799,,EU,IE,IE-KY,Portmagee,no,,,,,,,
+343945,IE-0067,small_airport,Feohanagh Airstrip,52.387396,-8.973234,,EU,IE,IE-KY,Feohanagh,no,,,,,,,
+508736,IE-0068,closed,Monahullen Airstrip,52.75131,-6.56447,,EU,IE,IE-CW,Monahullen,no,,,,,,,
+511393,IE-0069,small_airport,Clonkeiffy Farm Airstrip,53.80343,-7.18509,,EU,IE,IE-CN,,no,,,,,,,
+514608,IE-0070,small_airport,Drumgurra Airstrip,53.992919,-6.799064,,EU,IE,IE-MN,Drumgurra,no,,,,,,,
+519343,IE-0071,small_airport,Pettigo Airstrip,54.54779,-7.8412,,EU,IE,IE-DL,Pettigo,no,,,,,,,
+525749,IE-0072,small_airport,Adamstown Airfield,53.536548,-6.734977,200,EU,IE,IE-MH,Trim,no,,,,,,,EI01
+533242,IE-0073,small_airport,Abbeyleix Airfield,52.894444,-7.369167,380,EU,IE,IE-LS,Abbeyleix,no,,,,,,,
+533258,IE-0074,heliport,Tallaght University Hospital Heliport,53.289498,-6.376781,330,EU,IE,IE-D,Dublin,no,,,,TUH,https://tuh.ie/,,
+533267,IE-0075,heliport,Crumlin Children's Hospital Heliport,53.325197,-6.319065,150,EU,IE,IE-D,Dublin,no,,,,CHIC,,,
+29217,IE-0076,closed,Castlebar Airport,53.8484,-9.28037,,EU,IE,IE-MO,Castlebar,no,,,,,,,"CLB, EICB, EICB, CLB"
+29227,IE-0077,closed,Moyne Aerodrome,52.703098,-7.70528,400,EU,IE,IE-TA,Thurles,no,,,,,,https://en.wikipedia.org/wiki/Moyne_Aerodrome,"Áth na nUrlainn, EIMY"
+29902,IE-0078,closed,Gormanstown Aerodrome,53.6348,-6.2277,69,EU,IE,IE-MH,Gormanstown,no,,,,,,https://en.wikipedia.org/wiki/Gormanston_Aerodrome,"EIGM, EIGM"
+30993,IE-0079,closed,Brittas Bay Airfield,52.858208,-6.06759,50,EU,IE,IE-WW,Brittas Bay,no,,,,,,,"EIBB, EIBB"
+30994,IE-0080,closed,Castleforbes Airport,53.778301,-7.83528,150,EU,IE,IE-LD,Castleforbes,no,,,,,,,"EICS, EICS"
+30997,IE-0081,closed,Killenaule Airfield,52.634261,-7.635262,680,EU,IE,IE-TA,Killenaule,no,,,,,,,EIKI
+30998,IE-0082,closed,Moneygall Aerodrome,52.849998,-7.983,450,EU,IE,IE-OY,Moneygall,no,,,,,,,"Muine Gall, EIMG"
+30999,IE-0083,closed,Powerscourt Airfield,53.178301,-6.196495,470,EU,IE,IE-WW,Powerscourt,no,,,,,,,"EIPT, EIPT"
+43998,IE-0084,closed,Trevet Airfield,53.543611,-6.531944,385,EU,IE,IE-MH,Dunshaughlin,no,,,,,http://www.trevetairfield.com/,,"EITT, EITT"
+44000,IE-0085,closed,Castlebridge Airport,52.3978,-6.4628,79,EU,IE,IE-WX,Wexford,no,,,,,,,"WEX, EICD"
+599470,IE-0086,small_airport,Ballymoney Airfield,52.93241,-6.08221,,EU,IE,IE-WW,,no,,,,,,,
+603230,IE-0087,closed,Oranmore Aerodrome,53.283056,-8.918889,43,EU,IE,IE-G,Galway,no,,,,,,,RAF Oranmore
+604120,IE-0088,heliport,Executive Helicopters Ireland Helipad,53.12475,-8.47096,,EU,IE,IE-G,Barratoor,no,,,,,,,
+609498,IE-0089,small_airport,Coill an tSíáin Airstrip,53.60779,-9.45045,,EU,IE,IE-MO,Killateeaun,no,,,,,,,
+610026,IE-0090,small_airport,Cooley,53.98797,-6.221581,,EU,IE,IE-LH,,no,,,,,,,
+610135,IE-0091,small_airport,Curragh Camp Racecourse Airfield,53.165,-6.843333,344,EU,IE,IE-KE,,no,,,,,https://www.curragh.ie/,,
+610136,IE-0092,closed,Culmullen Airfield,53.479444,-6.605278,390,EU,IE,IE-MH,Curraghtown,no,,,,,,,
+610327,IE-0093,small_airport,Snug Beag Airfield,53.628417,-7.010758,,EU,IE,IE-WH,Crowenstown,no,EISB,,,,,,
+314970,IS-0001,closed,Suðureyri Airport,66.1318,-23.544,92,EU,IS,IS-4,Suðureyri,no,,,,,,,"SUY, BISU"
+343522,IS-0002,heliport,Hrauneyjarfoss Heliport,64.20043,-19.25403,1241,EU,IS,IS-8,Hella,no,,,,,,,
+356245,IS-0003,small_airport,Skaftafell Airport,63.99948,-16.94116,249,EU,IS,IS-8,Öræfi,no,BISL,,BISL,,,,
+356246,IS-0004,small_airport,Kárastaða Airport,64.57267,-21.89826,81,EU,IS,IS-3,Borgarnes,no,,,,BI03,,,
+513707,IS-0005,small_airport,Heiði - Fisfélag,64.111441,-21.706037,450,EU,IS,IS-1,Reykjavík,no,,,,BI43,https://fisflug.is,,
+520708,IS-0006,closed,RAF Kaldadarnes,63.928657,-21.168423,,EU,IS,IS-8,,no,,,,,,https://en.m.wikipedia.org/wiki/RAF_Kaldadarnes,
+523904,IS-0007,closed,Patterson Field,63.958584,-22.539807,,EU,IS,IS-2,,no,,,,,https://reykjanesgeopark.is/destination/patterson-airstrip/,,
+30715,IS-0008,closed,Einholtsmelar Airport,64.24533,-20.299587,289,EU,IS,IS-8,Einholtsmelar,no,,,,,,,BIEH
+30718,IS-0009,closed,Geysir Airport,64.306592,-20.277114,350,EU,IS,IS-8,Geysir,no,,,,,,,"BIGE, BIGE"
+30727,IS-0010,closed,Hrauneyjarfoss Airport,64.204759,-19.264756,1200,EU,IS,IS-8,Hrauneyjarfoss,no,,,,,,,"BIHX, BIHX"
+30737,IS-0011,closed,Melanes Airport,65.525829,-22.409813,148,EU,IS,IS-4,Melanes,no,,,,,,,BIMN
+42246,IS-0012,closed,Sauðanes Airport,66.251859,-15.273914,15,EU,IS,IS-6,Þórshöfn,no,,,,,,https://en.wikipedia.org/wiki/%C3%9E%C3%B3rsh%C3%B6fn_Airport,"THO, Thorshofn, BITH"
+308409,IS-0013,closed,Tálknafjörður Airport,65.676037,-24.006114,115,EU,IS,IS-4,Tálknafjörður,no,,,,,,,"BITF, BITF"
+600786,IS-0014,small_airport,Möðrudalur,65.384167,-15.904444,1475,EU,IS,IS-7,,no,,,,BI55,,,
+601841,IS-0015,small_airport,Geitamelur Airfield,63.828479,-20.17622,,EU,IS,IS-8,,no,,,,,,,
+602622,IS-0016,small_airport,Sauðárflugvöllur,64.842222,-16.036389,2200,EU,IS,IS-U-A,Sauðár,no,BISA,,,,,,
+604251,IS-0017,closed,Seyðisfjörður Airport,65.291666,-13.850477,,EU,IS,IS-7,Seyðisfjörður,no,,,,,,,"BISJ, SEJ"
+42315,JM-0001,closed,Gunters Hill Airport / Vernam Field,17.886,-77.303497,99,NA,JM,JM-13,Gimme-Me-Bit,no,,,,,,https://en.wikipedia.org/wiki/Vernam_Field,Vernam Field
+46450,JM-0002,small_airport,Hector’s River Agricultural Airstrip,18.054733,-76.283167,292,NA,JM,JM-04,Manchioneal,no,,,,,,,
+46451,JM-0003,small_airport,Tulloch Airstrip,18.104596899500002,-76.9878101349,300,NA,JM,JM-14,Bog Walk,no,,,,,,,
+46452,JM-0004,small_airport,Ewarton Airstrip,18.1739272531,-77.0685553551,600,NA,JM,JM-14,Ewarton,no,,,,,,,
+46453,JM-0005,small_airport,Worthy Park Airstrip,18.144975,-77.157884,1194,NA,JM,JM-14,Lluidas Vale,no,,,,,,,
+46454,JM-0006,small_airport,Port Esquivel Airstrip,17.891296,-77.136018,3,NA,JM,JM-14,Port Esquivel,no,,,,,,,
+46455,JM-0007,small_airport,Puerto Seco Airstrip,18.4666041204,-77.39469051360001,30,NA,JM,JM-06,Discovery Bay,no,,,,,,,
+46456,JM-0008,small_airport,Silent Hill Airstrip,18.196362,-77.492108,2940,NA,JM,JM-12,Christiana,no,,,,,,,
+46457,JM-0009,small_airport,Kirkvine Airstrip,18.07955,-77.478236,1368,NA,JM,JM-12,Williamsfield,no,,,,,,,
+46458,JM-0010,small_airport,Nain Airstrip,17.9770288591,-77.6070141792,550,NA,JM,JM-11,,no,,,,,,,Alpart Airstrip
+46459,JM-0011,small_airport,Mafoota Airstrip,18.371734,-77.89326,948,NA,JM,JM-08,Mafoota,no,,,,,,,
+313803,JM-0012,small_airport,Braco Airfield,18.47676,-77.489276,,NA,JM,JM-07,Braco,no,,,,,,,
+314183,JM-0013,closed,Rocky Point Airstrip,17.777,-77.2602,6,NA,JM,JM-13,Rocky Point,no,,,,,,,
+314184,JM-0014,heliport,Up-Park Camp Heliport,17.9883,-76.7761,190,NA,JM,JM-02,Kingston,no,,,,,,https://en.wikipedia.org/wiki/Up-Park_Camp,
+314185,JM-0015,small_airport,Moneague Training Camp Airfield,18.2822,-77.1054,1088,NA,JM,JM-06,Moneague,no,,,,,http://www.jdfmil.org/overview/bases/bases_home5.php,,
+314186,JM-0016,small_airport,Eastern Banana Estates Airstrip,17.9405,-76.3075,84,NA,JM,JM-03,Bath,no,,,,,,,
+314187,JM-0017,closed,Lydford Airstrip,18.3341,-77.1349,1484,NA,JM,JM-06,Golden Grove,no,,,,,,,
+338037,JM-0018,small_airport,Lionel Densham Aerodrome,17.91763,-77.74671,,NA,JM,JM-11,Watchwell,no,,,,,,,
+338038,JM-0019,closed,Caymanas Airfield,18.01444,-76.92416,,NA,JM,JM-14,Spanish Town,no,,,,,,,
+351933,JM-0020,heliport,Silent Waters Villa Heliport,18.43997,-77.98411,571,NA,JM,JM-08,Unity Hall,no,,,,,,,
+314181,JM-0021,closed,Marlboro Airport,18.019,-77.495001,2080,NA,JM,JM-12,Mandeville,no,,,,,,,MVJ
+43112,LSER,heliport,Raron Heliport,46.301595,7.832923,,EU,CH,CH-VS,Raron,no,LSER,,LSER,,,,
+43111,LSEZ,heliport,Zermatt  Heliport,46.02932,7.753366,5300,EU,CH,CH-VS,Zermatt,no,LSEZ,,LSEZ,,,,
+29494,LSGB,small_airport,Bex Airfield,46.258301,6.98639,1312,EU,CH,CH-VD,Bex,no,LSGB,,LSGB,,https://www.aerobex.ch/,https://de.wikipedia.org/wiki/Flugplatz_Bex,Aérodrome de Bex
+4489,LSGC,medium_airport,Les Eplatures Airport,47.083900451699996,6.792840003970001,3368,EU,CH,CH-NE,La Chaux-de-Fonds,no,LSGC,,LSGC,,http://www.leseplaturesairport.ch,https://en.wikipedia.org/wiki/Les_Eplatures_Airport,
+29495,LSGE,small_airport,Ecuvillens Airfield,46.755279,7.075746,2293,EU,CH,CH-FR,Ecuvillens,no,LSGE,,LSGE,,http://www.aerodrome-ecuvillens.ch/,https://fr.wikipedia.org/wiki/A%C3%A9rodrome_de_Fribourg-Ecuvillens,
+4490,LSGG,large_airport,Geneva International Airport,46.238098,6.10895,1411,EU,CH,CH-GE,Geneva,yes,LSGG,GVA,LSGG,,https://www.gva.ch/,https://en.wikipedia.org/wiki/Geneva_Airport,Cointrin Airport
+4491,LSGK,small_airport,Saanen Airfield,46.486525,7.248359,3307,EU,CH,CH-BE,Saanen,no,LSGK,,LSGK,,http://www.air-sarina.ch,https://fr.wikipedia.org/wiki/A%C3%A9rodrome_de_Saanen,
+29496,LSGL,small_airport,Lausanne la Blécherette Airport,46.54509,6.616629,2041,EU,CH,CH-VD,Lausanne,no,LSGL,,LSGL,,http://www.lausanne-airport.ch,https://en.wikipedia.org/wiki/Lausanne_Airfield,
+29497,LSGN,small_airport,Neuchâtel Airfield,46.957371,6.864574,1427,EU,CH,CH-NE,Boudry,no,LSGN,,LSGN,,http://www.neuchatel-airport.ch,https://en.wikipedia.org/wiki/Neuch%C3%A2tel_Airport,
+29498,LSGP,small_airport,La Côte Airfield,46.406399,6.25806,1352,EU,CH,CH-VD,La Côte,no,LSGP,,LSGP,,https://www.lsgp.ch/,https://en.wikipedia.org/wiki/La_C%C3%B4te_Airfield,
+30327,LSGR,small_airport,Reichenbach Air Base,46.613602,7.67778,2385,EU,CH,CH-BE,Reichenbach im Kandertal,no,LSGR,,LSGR,,,https://de.wikipedia.org/wiki/Flugplatz_Reichenbach,
+4492,LSGS,medium_airport,Sion Airport,46.219166,7.326944,1582,EU,CH,CH-VS,Sion,no,LSGS,SIR,LSGS,,http://www.sionairport.ch,https://en.wikipedia.org/wiki/Sion_Airport,LSMS
+29499,LSGT,small_airport,La Gruyère  Airfield,46.5942,7.09444,2257,EU,CH,CH-FR,Epagny,no,LSGT,,LSGT,,https://www.aerodrome-gruyere.ch/,https://de.wikipedia.org/wiki/Flugplatz_Gruy%C3%A8res,
+29500,LSGY,small_airport,Yverdon-les-Bains Airfield,46.761871,6.613178,1421,EU,CH,CH-VD,Yverdon-les-Bains,no,LSGY,,LSGY,,http://www.lsgy.ch,https://fr.wikipedia.org/wiki/A%C3%A9rodrome_d%27Yverdon-les-Bains,
+605583,LSHA,heliport,Gstaad-Inn Grund Heliport,46.42948,7.27132,3599,EU,CH,CH-BE,,no,LSHA,,LSHA,,,,
+324129,LSHC,heliport,Collombey-Muraz Heliport,46.268501,6.959773,,EU,CH,CH-VS,Collombey-Muraz,no,,,LSEC,,,,LSHC
+43110,LSHG,heliport,Gampel Heliport,46.310055,7.724794,,EU,CH,CH-VS,Gampel,no,,,LSEG,,,,
+324883,LSHI,heliport,Inselspital Hospital Heliport,46.948237,7.424296,1880,EU,CH,CH-BE,Bern,no,,,LSHI,,,,
+517211,LSHU,heliport,Geneva University Hospital Helipad,46.193079,6.149247,1390,EU,CH,CH-GE,Geneva,no,,,LSHU,,,,
+4493,LSMA,medium_airport,Alpnach Air Base,46.943901,8.28417,1460,EU,CH,CH-OW,Alpnach,no,LSMA,,LSMA,,,https://en.wikipedia.org/wiki/Alpnach_Air_Base,
+4494,LSMD,medium_airport,Dübendorf Air Base,47.398602,8.64823,1470,EU,CH,CH-ZH,Zurich,no,LSMD,,LSMD,,,https://en.wikipedia.org/wiki/D%C3%BCbendorf_Air_Base,
+4495,LSME,medium_airport,Emmen Air Base,47.092444,8.305184,1400,EU,CH,CH-LU,Emmen,no,LSME,EML,LSME,,https://saf.hermannkeist.ch/emmen.html,https://en.wikipedia.org/wiki/Milit%C3%A4rflugplatz_Emmen,
+29503,LSML,small_airport,Lodrino Air Base,46.295898,8.99213,850,EU,CH,CH-TI,Lodrino,no,,,LSPR,,,https://en.wikipedia.org/wiki/Lodrino_Air_Base,LSML
+4497,LSMM,small_airport,Meiringen Air Base,46.742324,8.108919,1895,EU,CH,CH-BE,Meiringen,no,,,LSMM,,,https://en.wikipedia.org/wiki/Meiringen_Air_Base,Militärflugplatz Meiringen
+4498,LSMP,medium_airport,Payerne Air Base,46.8432,6.91506,1465,EU,CH,CH-FR,Payerne,no,LSMP,VIP,LSMP,,,https://en.wikipedia.org/wiki/Payerne_Airport,Payerne Airport
+514021,LSMV,heliport,Davos Stilli Heliport,46.812229,9.849857,5157,EU,CH,CH-GR,Davos,no,,,LSMV,,,,
+29660,LSPA,small_airport,Amlikon Airfield,47.573983,9.047785,1371,EU,CH,CH-TG,Amlikon,no,LSPA,,LSPA,,,https://de.wikipedia.org/wiki/Flugplatz_Amlikon,Flugplatz Amlikon
+29505,LSPD,small_airport,Dittingen Airfield,47.438599,7.49139,1758,EU,CH,CH-BL,Dittingen,no,,,LSPD,,https://sg-dittingen.ch/,https://de.wikipedia.org/wiki/Flugplatz_Dittingen,"Dittingen, LSPD,"
+29506,LSPF,small_airport,Schmerlat Airfield,47.690203,8.526178,1519,EU,CH,CH-SH,Neunkirch,no,,,LSPF,,,https://de.wikipedia.org/wiki/Flugplatz_Schaffhausen,"Flugplatz Schmerlat, Schaffhausen"
+29507,LSPG,small_airport,Kägiswil Airfield,46.908298,8.25417,1525,EU,CH,CH-OW,Sarnen,no,LSPG,,LSPG,,http://www.airportlspg.ch/,https://de.wikipedia.org/wiki/Flugplatz_K%C3%A4giswil,Flugplatz Kägiswil
+29508,LSPH,small_airport,Winterthur Airfield,47.514999,8.77194,1506,EU,CH,CH-ZH,Winterthur,no,LSPH,,LSPH,,,https://de.wikipedia.org/wiki/Flugplatz_Winterthur,"Flugplatz Winterthur, Flugplatz Hegmatten"
+29510,LSPL,small_airport,Langenthal Airfield,47.18281,7.741191,1575,EU,CH,CH-BE,Bleienbach,no,LSPL,,LSPL,,https://www.lspl.ch/,https://de.wikipedia.org/wiki/Flugplatz_Langenthal,
+4500,LSPM,small_airport,Ambri Airport,46.512501,8.68978,3241,EU,CH,CH-TI,Quinto,no,LSPM,,LSPM,,https://www.ambri-airport.com/,https://en.wikipedia.org/wiki/Ambri_Airport,
+29511,LSPN,small_airport,Triengen Airfield,47.2267,8.07806,1594,EU,CH,CH-LU,Triengen,no,LSPN,,LSPN,,http://www.flyingranch.ch,http://de.wikipedia.org/wiki/Triengen,"Lucerne, Trisa"
+29512,LSPO,small_airport,Olten Airfield,47.34131,7.88494,1368,EU,CH,CH-SO,Olten,no,,,LSPO,,,https://de.wikipedia.org/wiki/Flugplatz_Olten,
+30169,LSPU,small_airport,Münster Airfield,46.480301,8.26333,4380,EU,CH,CH-VS,Münster,no,LSPU,,LSPU,,,https://fr.wikipedia.org/wiki/A%C3%A9rodrome_de_M%C3%BCnster,Muenster
+29513,LSPV,small_airport,Wangen-Lachen Airfield,47.204835,8.867346,1335,EU,CH,CH-SZ,Wangen,no,LSPV,,LSPV,,http://www.flugplatzwangen.ch/,https://de.wikipedia.org/wiki/Flugplatz_Wangen-Lachen,Flugplatz Wangen-Lachen
+31852,LSTA,small_airport,Raron Airfield,46.30449,7.819085,2029,EU,CH,CH-VS,Raron,no,LSTA,,LSTA,,,https://de.wikipedia.org/wiki/Flugplatz_Raron,"LSMN, Raron Air Base"
+29692,LSTB,small_airport,Bellechasse Airfield,46.979315,7.13253,1421,EU,CH,CH-FR,Sugiez,no,,,LSTB,,,https://de.wikipedia.org/wiki/Flugplatz_Bellechasse,Aérodrome de Bellechasse
+29515,LSTO,small_airport,Môtiers Airfield,46.916698,6.615,2402,EU,CH,CH-NE,Môtiers,no,LSTO,,LSTO,,,https://de.wikipedia.org/wiki/Flugplatz_M%C3%B4tiers,"Aérodrome de Môtiers, Flugplatz Môtiers"
+29516,LSTR,small_airport,Montricher Airfield,46.590263,6.400591,2178,EU,CH,CH-VD,Montricher,no,,,LSTR,,,https://de.wikipedia.org/wiki/Flugplatz_Montricher,"Aérodrome de Montricher, Flugplatz Montricher"
+4501,LSTS,small_airport,Sankt Stephan Airfield,46.497398,7.41257,3304,EU,CH,CH-BE,Sankt Stephan,no,LSTS,,LSTS,,,https://de.wikipedia.org/wiki/Flugplatz_St._Stephan,"Flugplatz St Stephan, St Stephan"
+30588,LSTZ,small_airport,Zweisimmen Airfield,46.551713,7.381012,3068,EU,CH,CH-BE,Zweisimmen,no,LSTZ,,LSTZ,,http://www.zweisimmen.aero,https://de.wikipedia.org/wiki/Flugplatz_Zweisimmen,Flugplatz Zweisimmen
+354300,LSVD,small_airport,Clariden-Hüfifirn Mountain Landing Site,46.821944,8.880277,,EU,CH,CH-GL,Plateau nördlich Planurahütte,no,LSVD,,LSVD,,,,
+594915,LSVP,small_airport,Petersgrat Mountain Landing Site,46.468889,7.828333,,EU,CH,CH-BE,Firnplateau,no,LSVP,,LSVP,,,,
+596089,LSVV,small_airport,Vorabgletscher Mountain Landing Site,46.878333,9.151944,,EU,CH,CH-GR,Sattel,no,LSVV,,LSVV,,,,
+324130,LSXG,heliport,Gsteigwiler Heliport,46.647697,7.878219,,EU,CH,CH-BE,Gsteigwiler,no,,,LSXG,,,,
+43114,LSXH,heliport,Holziken Heliport,47.314143,8.026126,,EU,CH,CH-AG,Holziken,no,,,LSXH,,https://roseheli.ch/index.php/homepage/about-us,,
+324185,LSXL,heliport,Lauterbrunnen Heliport,46.585497,7.913509,,EU,CH,CH-BE,Lauterbrunnen,no,,,LSXL,,,,
+324892,LSXM,heliport,Sankt Moritz-Bad Heliport,46.47895,9.82422,,EU,CH,CH-GR,Sankt Moritz,no,,,LSXM,,,,
+43118,LSXO,heliport,Sankt Gallen-Winkeln Heliport,47.405528,9.290367,,EU,CH,CH-SG,Sankt Gallen,no,,,LSXO,,http://www.tsis.ch/heli/heliport/stgallen-winkeln.php,,
+43113,LSXP,heliport,Pfaffnau Heliport,47.235216,7.910015,,EU,CH,CH-LU,Pfaffnau,no,,,LSXP,,https://www.swisshelicopter.ch/de/ueber-uns/standorte/pfaffnau,,
+43116,LSXR,heliport,Lodrino Heliport,46.2901725769043,8.992927551269531,,EU,CH,CH-TI,Lodrino,no,,,LSXR,,,,
+43197,LSXS,heliport,Schindellegi Heliport,47.170312,8.714098,2600,EU,CH,CH-SZ,Schindellegi,no,,,LSXS,,,,
+353992,LSXT,heliport,Trogen Heliport,47.408977,9.473074,2647,EU,CH,CH-AR,Trogen,no,,,LSXT,,,,Bleichi
+324197,LSXU,heliport,Untervaz Heliport,46.912621,9.55081,,EU,CH,CH-GR,Untervaz,no,,,LSXU,,,,
+43092,LSXY,heliport,Leysin  Heliport,46.341801,7.0204,,EU,CH,CH-VD,Leysin,no,,,LSEY,,,,
+514016,LSXZ,heliport,Schattenhalb-Meiringen Heliport,46.71096,8.20148,2625,EU,CH,CH-BE,Schattenhalb,no,,,LSXZ,LSXZ,https://www.swisshelicopter.ch/en/about-us/helicopter-bases/schattenhalb-meiringen,,Geissholz Heliport
+596090,LSYI,small_airport,Limmerenfirn Mountain Landing Site,46.810556,8.967778,,EU,CH,CH-GL,Oberer Firnrand,no,LSYI,,LSYI,,,,
+594914,LSYK,small_airport,Kanderfirn Mountain Landing Site,46.485833,7.828333,,EU,CH,CH-BE,West of Mutthorn hut,no,LSYK,,LSYK,,,,
+594957,LSYR,small_airport,Rosa Blanche Mountain Landing Site,46.060833,7.354722,,EU,CH,CH-VS,Grat südlich Gipfel,no,LSYR,,LSYR,,,,
+523137,LSYX,small_airport,Glacier du Trient Mountain Landing Site,45.9883,7.0425,,EU,CH,CH-VS,Firnrand,no,LSYX,,LSYX,,,,
+4502,LSZA,medium_airport,Lugano Airport,46.004299,8.91058,915,EU,CH,CH-TI,Agno,yes,LSZA,LUG,LSZA,,https://www.luganoairport.ch/en/,https://en.wikipedia.org/wiki/Lugano_Airport,
+4503,LSZB,medium_airport,Bern Airport,46.912736,7.498819,1671,EU,CH,CH-BE,Bern,yes,LSZB,BRN,LSZB,,https://www.bernairport.ch/de/,https://en.wikipedia.org/wiki/Bern_Airport,"LSZB, Belp, Bern-Belp, Bern-Belp Regional Airfield, Regionalflugplatz Bern-Belp"
+46492,LSZC,small_airport,Buochs Airport,46.974444,8.396944,1475,EU,CH,CH-NW,Buochs,no,LSZC,BXO,LSZC,,http://www.airportbuochs.ch/,https://en.wikipedia.org/wiki/Buochs_Airport,LSMU
+29518,LSZE,small_airport,Bad Ragaz Airfield,47.014904,9.481815,1617,EU,CH,CH-SG,Bad Ragaz,no,LSZE,,LSZE,,http://www.lsze.ch/,https://de.wikipedia.org/wiki/Flugplatz_Bad_Ragaz,
+29519,LSZF,small_airport,Birrfeld Airfield,47.4436,8.23361,1300,EU,CH,CH-AG,Lupfig,no,LSZF,,LSZF,,http://www.birrfeld.ch/,https://de.wikipedia.org/wiki/Flugplatz_Birrfeld,
+4504,LSZG,medium_airport,Grenchen Airfield,47.181599,7.41719,1411,EU,CH,CH-SO,Grenchen,no,LSZG,,LSZG,,http://www.airport-grenchen.ch/,https://en.wikipedia.org/wiki/Grenchen_Airport,
+4505,LSZH,large_airport,Zürich Airport,47.458056,8.548056,1417,EU,CH,CH-ZH,Zurich,yes,LSZH,ZRH,LSZH,,http://www.zurich-airport.com/,https://en.wikipedia.org/wiki/Zurich_Airport,
+29520,LSZI,small_airport,Fricktal-Schupfart Airfield,47.5089,7.95,1788,EU,CH,CH-AG,Schupfart,no,LSZI,,LSZI,,,https://de.wikipedia.org/wiki/Flugplatz_Fricktal-Schupfart,
+29521,LSZJ,small_airport,Courtelary Airfield,47.183374,7.09085,2247,EU,CH,CH-BE,Courtelary,no,LSZJ,,LSZJ,,,https://fr.wikipedia.org/wiki/A%C3%A9rodrome_de_Courtelary,
+29522,LSZK,small_airport,Speck-Fehraltorf Airfield,47.3764,8.7575,1748,EU,CH,CH-ZH,Fehraltorf,no,LSZK,,LSZK,,https://www.fgzo.ch/,https://de.wikipedia.org/wiki/Flugplatz_Speck-Fehraltorf,Flugplatz Speck-Fehraltorf
+29523,LSZL,small_airport,Locarno Airport,46.162535,8.878908,650,EU,CH,CH-TI,Locarno,no,LSZL,,LSZL,,,https://en.wikipedia.org/wiki/Locarno_Airport,
+4496,LSZM,small_airport,Mollis Airfield,47.078353,9.064662,1485,EU,CH,CH-GL,Mollis,no,LSZM,,LSZM,,http://www.flugplatz-mollis.ch/,http://de.wikipedia.org/wiki/Mollis#Milit.C3.A4rflugplatz,"LSMF, Flugplatz Mollis, Militärflugplatz Mollis, Mollis Air Base"
+29524,LSZN,small_airport,Hausen am Albis Airfield,47.238602,8.51556,1928,EU,CH,CH-ZH,Hausen am Albis,no,LSZN,,LSZN,,https://www.fgho.ch/,https://de.wikipedia.org/wiki/Flugplatz_Hausen_am_Albis,"Flugfeld Hausen am Albis, Flugplatz Hausen am Albis"
+29525,LSZO,small_airport,Luzern-Beromünster Airfield,47.188993,8.204556,2146,EU,CH,CH-LU,Neudorf,no,LSZO,,LSZO,,https://www.flubag.ch,https://de.wikipedia.org/wiki/Flugplatz_Luzern-Berom%C3%BCnster,
+29526,LSZP,small_airport,Biel-Kappelen Airfield,47.088242,7.289055,1437,EU,CH,CH-BE,Kappelen,no,LSZP,,LSZP,,https://lszp.ch,https://de.wikipedia.org/wiki/Flugplatz_Biel-Kappelen,Worben
+300136,LSZQ,small_airport,Bressaucourt Airfield,47.392408,7.028956,1866,EU,CH,CH-JU,Bressaucourt,no,LSZQ,,LSZQ,,https://aerojura.ch/,https://fr.wikipedia.org/wiki/A%C3%A9rodrome_de_Bressaucourt,
+4506,LSZR,medium_airport,Sankt Gallen Altenrhein Airport,47.485001,9.56077,1306,EU,CH,CH-SG,St. Gallen,yes,LSZR,ACH,LSZR,,https://www.peoples.ch/lszr,https://en.wikipedia.org/wiki/St._Gallen-Altenrhein_Airport,
+4507,LSZS,medium_airport,Engadin Airport,46.5341,9.88411,5600,EU,CH,CH-GR,Samedan,no,LSZS,SMV,LSZS,,https://www.engadin-airport.ch/,https://en.wikipedia.org/wiki/Samedan_Airport,Engadin
+29527,LSZT,small_airport,Lommis Airfield,47.524399,9.00306,1539,EU,CH,CH-TG,Lommis,no,LSZT,,LSZT,,https://www.mfgt.ch/flugplatz/,https://de.wikipedia.org/wiki/Flugplatz_Lommis,Flugplatz Lommis
+29528,LSZU,small_airport,Buttwil Airfield,47.264702,8.3025,2372,EU,CH,CH-AG,Buttwil,no,LSZU,,LSZU,,,https://de.wikipedia.org/wiki/Flugplatz_Buttwil,
+29529,LSZV,small_airport,Sitterdorf Airfield,47.5089,9.26278,1660,EU,CH,CH-TG,Sitterdorf,no,LSZV,,LSZV,,,https://de.wikipedia.org/wiki/Flugplatz_Sitterdorf,"Flugplatz Sitterdorf, Sportflugplatz Sitterdorf"
+29530,LSZW,small_airport,Thun Airfield,46.756401,7.60056,1837,EU,CH,CH-BE,Thun,no,LSZW,,LSZW,,http://www.thun-airfield.ch,https://de.wikipedia.org/wiki/Flugplatz_Thun,"Flugplatz Thun, FVT"
+29531,LSZX,small_airport,Schänis Airfield,47.1717,9.03944,1365,EU,CH,CH-SG,Schänis,no,LSZX,,LSZX,,,https://de.wikipedia.org/wiki/Flugplatz_Sch%C3%A4nis,
+4679,MKBS,medium_airport,Ian Fleming International Airport,18.404079,-76.969754,90,NA,JM,JM-05,Boscobel,yes,MKBS,OCJ,MKBS,,http://www.aaj.com.jm/ourairports/index.php#boscobel,https://en.wikipedia.org/wiki/Ian_Fleming_International_Airport,Boscobel Aerodrome
+4680,MKJP,large_airport,Norman Manley International Airport,17.935699462890625,-76.7874984741211,10,NA,JM,JM-01,Kingston,yes,MKJP,KIN,MKJP,,,https://en.wikipedia.org/wiki/Norman_Manley_International_Airport,
+4681,MKJS,large_airport,Sangster International Airport,18.50342,-77.91323,4,NA,JM,JM-08,Montego Bay,yes,MKJS,MBJ,MKJS,,https://www.mbjairport.com/,https://en.wikipedia.org/wiki/Sangster_International_Airport,Montego Bay
+4682,MKKJ,medium_airport,Ken Jones Airport,18.1987991333,-76.53450012210001,20,NA,JM,JM-04,Ken Jones,no,MKKJ,POT,MKKJ,,,https://en.wikipedia.org/wiki/Ken_Jones_Aerodrome,
+32020,MKNG,small_airport,Negril Airport,18.341712,-78.334164,9,NA,JM,JM-09,Negril,no,MKNG,NEG,MKNG,,,https://en.wikipedia.org/wiki/Negril_Aerodrome,
+4683,MKTP,medium_airport,Tinson Pen Airport,17.98859977722168,-76.82379913330078,16,NA,JM,JM-02,Tinson Pen,yes,MKTP,KTP,MKTP,,,https://en.wikipedia.org/wiki/Tinson_Pen_Airport,
+35340,MYA0,small_airport,Moores Island Airport,26.317729,-77.561331,16,NA,BS,BS-SO,Moore's Island,no,MYAO,,MYAO,MYAO,,https://en.wikipedia.org/wiki/Mores_Island_Airport,Hard Bargain
+4924,MYAB,medium_airport,Clarence A. Bain Airport,24.287701,-77.684601,19,NA,BS,BS-SA,Mangrove Cay,no,MYAB,MAY,MYAB,,,https://en.wikipedia.org/wiki/Clarence_A._Bain_Airport,
+4925,MYAF,medium_airport,Andros Town Airport,24.697901,-77.795601,5,NA,BS,BS-NS,Andros Town,yes,MYAF,ASD,MYAF,,,https://en.wikipedia.org/wiki/Andros_Town_International_Airport,
+4926,MYAK,medium_airport,Congo Town Airport,24.158701,-77.589798,15,NA,BS,BS-SA,Andros,yes,MYAK,TZN,MYAK,COX,,https://en.wikipedia.org/wiki/South_Andros_Airport,"Congotown Airport, South Andros Airport"
+4927,MYAM,medium_airport,Leonard M. Thompson International Airport,26.510711,-77.084262,6,NA,BS,BS-CO,Marsh Harbour,yes,MYAM,MHH,MYAM,,,https://en.wikipedia.org/wiki/Marsh_Harbour_Airport,Marsh Harbour International Airport
+4928,MYAN,medium_airport,San Andros Airport,25.053800582885742,-78.04900360107422,5,NA,BS,BS-NS,Andros Island,yes,MYAN,SAQ,MYAN,,,https://en.wikipedia.org/wiki/San_Andros_Airport,
+4929,MYAP,medium_airport,Spring Point Airport,22.441799,-73.970901,11,NA,BS,BS-AK,Spring Point,yes,MYAP,AXP,MYAP,,,https://en.wikipedia.org/wiki/Spring_Point_Airport,
+4930,MYAS,small_airport,Sandy Point Airport,26.004698,-77.395622,8,NA,BS,BS-SO,Sandy Point,no,MYAS,,MYAS,,,https://en.wikipedia.org/wiki/Sandy_Point_Airport,
+4931,MYAT,medium_airport,Treasure Cay Airport,26.7453,-77.391296,8,NA,BS,BS-CO,Treasure Cay,yes,MYAT,TCB,MYAT,,,https://en.wikipedia.org/wiki/Treasure_Cay_Airport,
+29641,MYAW,small_airport,Walkers Cay Airport,27.259656,-78.400455,10,NA,BS,BS-NO,Walkers Cay,no,MYAW,WKR,MYAW,,,https://en.wikipedia.org/wiki/Walker%27s_Cay_Airport,
+4932,MYAX,small_airport,Spanish Cay Airport,26.9503,-77.5438,10,NA,BS,BS-NO,,no,MYAX,,MYAX,,,https://en.wikipedia.org/wiki/Spanish_Cay_Airport,
+4933,MYBC,medium_airport,Chub Cay Airport,25.417101,-77.880898,5,NA,BS,BS-NS,Chub Cay,yes,MYBC,CCZ,MYBC,,,https://en.wikipedia.org/wiki/Chub_Cay_International_Airport,
+4934,MYBG,medium_airport,Great Harbour Cay Airport,25.7383,-77.840103,18,NA,BS,BS-BY,Bullocks Harbour,no,MYBG,GHC,MYBG,,,https://en.wikipedia.org/wiki/Great_Harbour_Cay_Airport,
+326434,MYBO,heliport,Ocean Cay Heliport,25.424885,-79.210192,5,NA,BS,BS-BI,Ocean Cay,no,MYBO,,MYBO,,,https://en.wikipedia.org/wiki/Ocean_Cay_Airport,Sandy Cay
+4935,MYBS,medium_airport,South Bimini Airport,25.6998996735,-79.2647018433,10,NA,BS,BS-BI,South Bimini,yes,MYBS,BIM,MYBS,,,https://en.wikipedia.org/wiki/South_Bimini_Airport,
+4936,MYCA,medium_airport,Arthur's Town Airport,24.6294,-75.673797,18,NA,BS,BS-CI,Arthur's Town,yes,MYCA,ATC,MYCA,,,https://en.wikipedia.org/wiki/Arthur's_Town_Airport,
+4937,MYCB,medium_airport,New Bight Airport,24.3153,-75.452301,5,NA,BS,BS-CI,Cat Island,yes,MYCB,TBI,MYCB,,,https://en.wikipedia.org/wiki/New_Bight_Airport,
+30866,MYCC,small_airport,Cat Cay Airport,25.554425,-79.275404,14,NA,BS,BS-BI,North Cat Cay,no,MYCC,CXY,MYCC,,http://web.archive.org/web/20210124061911/http://www.catcayyachtclub.com/club/scripts/library/view_document.asp?NS=IS&DN=AIRPORT,https://en.wikipedia.org/wiki/Cat_Cays_Airport,
+31985,MYCH,small_airport,Hawks Nest Airport,24.15449,-75.51796,3,NA,BS,BS-CI,Hawks Nest Creek,no,,,MYCH,,http://www.hawks-nest.com/airport/,https://en.wikipedia.org/wiki/Hawks_Nest_Airport,
+4938,MYCI,medium_airport,Colonel Hill Airport,22.7456,-74.182404,5,NA,BS,BS-CK,Colonel Hill,yes,MYCI,CRI,MYCI,,,https://en.wikipedia.org/wiki/Colonial_Hill_Airport,Crooked Island Airport
+32181,MYCP,small_airport,Pitts Town Airport,22.8297,-74.3461,,NA,BS,BS-CK,Pitts Town,no,MYCP,PWN,MYCP,,,https://en.wikipedia.org/wiki/Pitts_Town_Airport,
+31986,MYCS,closed,Cay Sal Airport,23.697625,-80.389781,5,NA,BS,BS-BI,Cay Sal,no,,,,,,https://en.wikipedia.org/wiki/Cay_Sal_Airport,MYCS
+300108,MYCZ,heliport,AUTEC Heliport,24.709722,-77.7725,37,NA,BS,BS-NS,Andros Town,no,MYCZ,,MYCZ,NCZ,,https://en.wikipedia.org/wiki/Autec_Heliport,Atlantic Undersea Test and Evaluation Center
+46383,MYEB,small_airport,Black Point Airstrip,24.089488,-76.397917,10,NA,BS,BS-EX,Black Point,no,MYEB,,MYEB,,,https://en.wikipedia.org/wiki/Black_Point_Airport,
+4939,MYEF,medium_airport,Exuma International Airport,23.562599,-75.877998,9,NA,BS,BS-EX,Moss Town,yes,MYEF,GGT,MYEF,,,https://en.wikipedia.org/wiki/Exuma_International_Airport,
+4941,MYEH,medium_airport,North Eleuthera Airport,25.475823,-76.680784,13,NA,BS,BS-HI,North Eleuthera,yes,MYEH,ELH,MYEH,,,https://en.wikipedia.org/wiki/North_Eleuthera_Airport,
+31989,MYEL,small_airport,Lee Stocking Airport,23.7756,-76.1036,,NA,BS,BS-EX,Lee Stocking,no,,,MYEL,,,https://en.wikipedia.org/wiki/Lee_Stocking_Airport,
+4942,MYEM,medium_airport,Governor's Harbour Airport,25.2847,-76.331001,26,NA,BS,BS-CE,Governor's Harbour,yes,MYEM,GHB,MYEM,,,https://en.wikipedia.org/wiki/Governor's_Harbour_Airport,
+4943,MYEN,medium_airport,Normans Cay Airport,24.594299,-76.820198,8,NA,BS,BS-EX,Normans Cay,no,MYEN,NMC,MYEN,,,https://en.wikipedia.org/wiki/Norman%27s_Cay_Airport,
+4944,MYER,medium_airport,Rock Sound International Airport,24.89165,-76.177602,10,NA,BS,BS-SE,Rock Sound,yes,MYER,RSD,MYER,,,https://en.wikipedia.org/wiki/Rock_Sound_International_Airport,
+4945,MYES,medium_airport,Staniel Cay Airport,24.1691,-76.439102,5,NA,BS,BS-EX,Staniel Cay,no,MYES,TYM,MYES,,,https://en.wikipedia.org/wiki/Staniel_Cay_Airport,
+31990,MYEY,small_airport,Torch Cay Airport,23.3972,-75.496902,10,NA,BS,BS-EX,Hog Cay,no,MYTC,,MYTC,,,https://en.wikipedia.org/wiki/Torch_Cay_Airport,"MYEY, Hog Cay Airport, Blue Island Airfield"
+31991,MYGD,small_airport,Deep Water Cay Airport,26.631701,-77.9217,,NA,BS,BS-EG,Deep Water Cay,no,MYGD,,MYGD,,,https://en.wikipedia.org/wiki/Deep_Water_Cay_Airport,
+4946,MYGF,large_airport,Grand Bahama International Airport,26.557996,-78.695583,7,NA,BS,BS-FP,Freeport,yes,MYGF,FPO,MYGF,,,https://en.wikipedia.org/wiki/Grand_Bahama_International_Airport,
+31992,MYGM,small_airport,Grand Bahama Auxiliary Airfield,26.631901,-78.3592,8,NA,BS,BS-EG,High Rock,no,,,MYGM,,,https://en.wikipedia.org/wiki/Grand_Bahama_Aux_AF_Airport,
+32679,MYGW,small_airport,West End Airport,26.685301,-78.974998,5,NA,BS,BS-WG,West End,no,MYGW,WTD,MYGW,,,https://en.wikipedia.org/wiki/West_End_Airport,
+4947,MYIG,medium_airport,Inagua Airport,20.975,-73.666901,8,NA,BS,BS-IN,Matthew Town,yes,MYIG,IGA,MYIG,,,https://en.wikipedia.org/wiki/Inagua_Airport,Inagua International
+4948,MYLD,medium_airport,Deadman's Cay Airport,23.1790008545,-75.09359741210001,9,NA,BS,BS-LI,Deadman's Cay,yes,MYLD,LGI,MYLD,,,https://en.wikipedia.org/wiki/Deadman's_Cay_Airport,
+326433,MYLR,medium_airport,Hard Bargain Airport,23.009934,-74.904851,11,NA,BS,BS-LI,,no,,,MYLR,,,https://en.wikipedia.org/wiki/Hard_Bargain_Airport,Diamond Roads
+4949,MYLS,medium_airport,Stella Maris Airport,23.58303,-75.268873,10,NA,BS,BS-LI,Stella Maris,yes,MYLS,SML,MYLS,,,https://en.wikipedia.org/wiki/Stella_Maris_Airport,
+4950,MYMM,medium_airport,Mayaguana Airport,22.379499,-73.013494,11,NA,BS,BS-MG,Abraham Bay Settlement,yes,MYMM,MYG,MYMM,,,https://en.wikipedia.org/wiki/Mayaguana_Airport,
+4951,MYNN,large_airport,Lynden Pindling International Airport,25.039,-77.466202,16,NA,BS,BS-NP,Nassau,yes,MYNN,NAS,MYNN,,http://www.nas.bs/,https://en.wikipedia.org/wiki/Lynden_Pindling_International_Airport,"Windsor Field, Nassau International Airport"
+4952,MYRD,medium_airport,Duncan Town Airport,22.181801,-75.7295,6,NA,BS,BS-RI,Duncan Town,no,MYRD,DCT,MYRD,,,https://en.wikipedia.org/wiki/Duncan_Town_Airport,
+4953,MYRP,small_airport,Rum Cay International Airport,23.68344,-74.836302,15,NA,BS,BS-RC,Port Nelson,no,MYRP,RCY,MYRP,,,https://en.wikipedia.org/wiki/Port_Nelson_Airport,"Port Nelson Airport, New Port Nelson Airport"
+4954,MYSM,large_airport,San Salvador International Airport,24.063041,-74.523233,24,NA,BS,BS-SS,San Salvador,yes,MYSM,ZSA,MYSM,,,https://en.wikipedia.org/wiki/San_Salvador_Airport,Cockburn Town Airport
+35341,MYX4,small_airport,Big Whale Cay Airport,25.399599,-77.791,16,NA,BS,BS-NS,Big Whale Cay,no,MYBW,,MYBW,,,,MYX4
+35344,MYX6,heliport,Oakes Field-Nassau,25.04050064086914,-77.35150146484375,10,NA,BS,BS-NP,Nassau,no,,,MYX6,MYX6,,,
+35345,MYX7,small_airport,Rudder Cut Cay Airport,23.88640022277832,-76.25370025634766,10,NA,BS,BS-EX,Rudder Cut Cay,no,,,MYX7,MYX7,,,
+35346,MYX8,small_airport,Darby Island Airport,23.850299835205078,-76.22820281982422,5,NA,BS,BS-EX,Darby Island,no,,,MYX8,MYX8,,,
+35347,MYXC,small_airport,Hog Cay North Airport,23.6007,-75.339302,5,NA,BS,BS-LI,Long Island,no,,,,MYXC,,,Hog Key
+31997,MYXD,small_airport,Leaf Cay Airport,24.149435,-76.472843,,NA,BS,BS-EX,Leaf Cay,no,,,,MYXD,,https://en.wikipedia.org/wiki/Leaf_Cay_Airport,
+337551,MYXF,small_airport,Little Darby Island Airport,23.85814,-76.22309,45,NA,BS,BS-EX,Little Darby Island,no,,,,MYXF,,https://en.wikipedia.org/wiki/Little_Darby_Island_Airport,
+35348,MYXH,small_airport,Sampson Cay Airport,24.216079,-76.478458,8,NA,BS,BS-EX,Sampson Cay,no,,,,MYXH,,https://en.wikipedia.org/wiki/Sampson_Cay_Airport,
+35342,MYZ3,small_airport,Little Whale Cay Berry Islands Airport,25.449349,-77.759991,5,NA,BS,BS-NS,Little Whale Cay,no,MYBX,,MYBX,MYZ3,,https://en.wikipedia.org/wiki/Lt._Whale_Cay_Airport,
+29533,NA-0001,small_airport,Kwessi Dunes Airfield,-24.837799,15.9069,2907,AF,NA,NA-HA,,no,,,,,,,
+29535,NA-0002,small_airport,Aminuis Pan Landing Site,-23.607200622558594,19.915800094604492,4075,AF,NA,NA-OH,Aminuis,no,,,,,,,
+29536,NA-0003,small_airport,Anib Lodge Landing Site,-24.4347,18.104401,3950,AF,NA,NA-HA,,no,FYAG,,FYAG,,,,
+29537,NA-0004,small_airport,Aranos Airport,-24.128295,19.114591,3904,AF,NA,NA-HA,Aranos,no,FYAN,,FYAN,,,,
+29538,NA-0005,small_airport,Aranos Pan Landing Site,-24.109399795532227,19.288299560546875,3891,AF,NA,NA-HA,Aranos,no,,,,,,,
+29540,NA-0006,small_airport,Auob Lodge Airport,-24.822194,18.762192,3730,AF,NA,NA-HA,,no,FYAL,,FYAL,,,,
+29542,NA-0007,closed,Basaroot Landing Site,-23.7583007812,18.2938995361,4163,AF,NA,NA-HA,,no,,,,,,,
+29543,NA-0008,small_airport,Bitterwasser N. Sta Airport,-23.865800857543945,17.991100311279297,4150,AF,NA,NA-HA,,no,,,,,,,
+29544,NA-0009,small_airport,Bitterwasser North Airport,-23.86720085144043,17.979999542236328,4154,AF,NA,NA-HA,,no,,,,,,,
+29546,NA-0010,small_airport,Blumfelde Pan Landing Site,-23.565000534057617,18.3710994720459,4219,AF,NA,NA-HA,,no,,,,,,,
+29547,NA-0011,small_airport,Bush Breaks Lodge Landing Site,-22.327800750732422,19.750600814819336,4734,AF,NA,NA-OH,,no,,,,,,,
+29549,NA-0012,small_airport,Bagani Airport,-18.11848,21.623296,3314,AF,NA,NA-KE,Bagani,no,,BQI,FYBG,,,,
+29550,NA-0013,small_airport,Derm East Pan Landing Site,-23.66670036315918,18.216699600219727,4219,AF,NA,NA-HA,Derm,no,,,,,,,
+29551,NA-0014,small_airport,Dordabis Carpet Airport,-22.95439910888672,17.639699935913086,4970,AF,NA,NA-KH,Dordabis,no,,,,,,,
+29552,NA-0015,small_airport,Eirup Landing Site,-24.23189926147461,18.40920066833496,3921,AF,NA,NA-HA,Eirup,no,,,,,,,
+29553,NA-0016,small_airport,Eureka Farm Airport,-21.198099,17.8211,4705,AF,NA,NA-OD,,no,,,,,,,
+29554,NA-0017,small_airport,Georgia Peter Schomarz Landing Site,-23.28059959411621,18.634199142456055,4298,AF,NA,NA-OH,,no,,,,,,,
+29557,NA-0018,small_airport,Greub Landing Site,-23.12190055847168,16.733600616455078,5604,AF,NA,NA-KH,,no,,,,,,,
+29558,NA-0019,small_airport,Grootpan East Landing Site,-23.543100357055664,18.384199142456055,4259,AF,NA,NA-HA,,no,,,,,,,
+29559,NA-0020,small_airport,Hannover N Airport,-23.361900329589844,17.80389976501465,4459,AF,NA,NA-KH,,no,,,,,,,
+29560,NA-0021,small_airport,Haribes Dam Strip,-24.6210994720459,17.540800094604492,3894,AF,NA,NA-HA,Haribes Dam,no,,,,,,,
+29561,NA-0022,small_airport,Hetaku Game Lodge Landing Site,-21.98189926147461,18.507200241088867,5128,AF,NA,NA-OH,,no,,,,,,,
+29563,NA-0023,small_airport,Judaea Strip,-23.745800018310547,18.091100692749023,4216,AF,NA,NA-HA,,no,,,,,,,
+29564,NA-0024,small_airport,Julia Landing Site,-22.969999313354492,18.193899154663086,4616,AF,NA,NA-KH,,no,,,,,,,
+29567,NA-0025,small_airport,Kalkrand Pan Landing Site,-24.06220054626465,17.596900939941406,4022,AF,NA,NA-HA,Kalkrand,no,,,,,,,
+29569,NA-0026,small_airport,Kamombombe East Airport,-21.614200592041016,16.055599212646484,4098,AF,NA,NA-ER,,no,,,,,,,
+29570,NA-0027,small_airport,Kansimba Landing Site,-22.044443,16.178859,4098,AF,NA,NA-ER,,no,FYNB,,FYNB,,,,
+29572,NA-0028,small_airport,Kentani Landing Site,-23.862199783325195,17.857200622558594,4055,AF,NA,NA-HA,,no,,,,,,,
+29573,NA-0029,small_airport,Kentucky Sud Pan Landing Site,-22.7450008392334,19.31329917907715,4554,AF,NA,NA-OH,,no,,,,,,,
+29574,NA-0030,small_airport,Kerweder Airport,-24.96310043334961,16.013599395751953,3179,AF,NA,NA-HA,,no,,,,,,,
+29575,NA-0031,small_airport,Khorab Safari Lodge Airport,-19.641399,17.319401,4616,AF,NA,NA-OD,,no,,,,,,,
+29576,NA-0032,small_airport,Kiripotib Landing Site,-23.32830047607422,17.946399688720703,4475,AF,NA,NA-KH,Klein Nauas,no,,,,,,,
+29577,NA-0033,small_airport,Klein Aub 15M Landing Site,-23.790599822998047,16.658599853515625,5085,AF,NA,NA-HA,Klein Aub,no,,,,,,,
+29578,NA-0034,small_airport,Klein Aub Pan Ok Landing Site,-23.78059959411621,16.645000457763672,5105,AF,NA,NA-HA,Klein Aub,no,,,,,,,
+29580,NA-0035,small_airport,Louwater Pan Landing Site,-23.267104,17.733651,4551,AF,NA,NA-KH,,no,,,,,,,
+29581,NA-0036,small_airport,Maltahoehe 4 Kal Landing Site,-24.531400680541992,17.18440055847168,4446,AF,NA,NA-HA,Maltahoehe,no,,,,,,,
+29582,NA-0037,small_airport,Maltahoehe 5 Kal Landing Site,-24.11079978942871,17.564199447631836,4121,AF,NA,NA-HA,Maltahoehe,no,,,,,,,
+29583,NA-0038,small_airport,Maltahoehe 6 Kal Landing Site,-24.12529945373535,17.55780029296875,4114,AF,NA,NA-HA,Maltahoehe,no,,,,,,,
+29584,NA-0039,small_airport,Maltahoehe 7 Kal Landing Site,-24.336700439453125,17.340599060058594,4229,AF,NA,NA-HA,Maltahoehe,no,,,,,,,
+29585,NA-0040,small_airport,Maltahoehe 8 Kal Landing Site,-24.343900680541992,17.332199096679688,4216,AF,NA,NA-HA,Maltahoehe,no,,,,,,,
+29586,NA-0041,small_airport,Maltahoehe 9 Kal Landing Site,-24.510799407958984,17.18829917907715,4439,AF,NA,NA-HA,Maltahoehe,no,,,,,,,
+29588,NA-0042,small_airport,Mbela Big Wings Landing Site,-23.74250030517578,17.911699295043945,4226,AF,NA,NA-HA,,no,,,,,,,
+29589,NA-0043,small_airport,Hammerstein Airstrip,-24.889386,16.198004,4849,AF,NA,NA-HA,,no,FYHM,,,,,,
+29591,NA-0044,small_airport,Moscow Landing Site,-25.183300018310547,19.256900787353516,3481,AF,NA,NA-HA,,no,,,,,,,
+42333,NA-0045,small_airport,Vredeshoop Landing Site,-27.100282669067383,19.53445053100586,2926,AF,NA,NA-KA,,no,,,,,,,
+29594,NA-0046,small_airport,Namib Naukluft Landing Site,-23.9950008392334,15.9306001663208,3232,AF,NA,NA-HA,,no,,,,,,,
+29595,NA-0047,small_airport,Namibia East Air Base,-17.775299,25.186701,3048,AF,NA,NA-CA,Impalila,no,,,,,,,
+29597,NA-0048,small_airport,Oha Kaua/Otjiwa Lodge Landing Site,-20.751699447631836,16.798599243164062,5121,AF,NA,NA-OD,,no,,,,,,,
+29598,NA-0049,small_airport,Ohlsenhagen Landing Site,-22.271099090576172,19.00189971923828,4954,AF,NA,NA-OH,,no,,,,,,,
+29601,NA-0050,small_airport,Okosongoro Airport Airport,-21.118099,16.0858,4872,AF,NA,NA-ER,,no,,,,,,,
+29604,NA-0051,small_airport,Omawewoz Airport,-21.608299255371094,19.408599853515625,4623,AF,NA,NA-OH,Omamewozonyanda,no,,,,,,,
+29606,NA-0052,small_airport,Omuramba Airport,-21.423099517822266,19.283599853515625,4728,AF,NA,NA-OH,,no,,,,,,,
+29607,NA-0053,small_airport,Onjossa Airport,-22.16830062866211,16.301700592041016,4055,AF,NA,NA-ER,,no,,,,,,,
+29613,NA-0054,small_airport,Roidina Peter Jo Airport,-21.18779945373535,16.06220054626465,4600,AF,NA,NA-ER,,no,,,,,,,
+29614,NA-0055,small_airport,Rostock Ritz Lodge Airport,-23.542200088500977,15.838899612426758,2927,AF,NA,NA-KH,Rostock,no,,,,,,,
+29615,NA-0056,small_airport,Schlip 1 Road113 Landing Site,-23.963600158691406,17.890600204467773,4049,AF,NA,NA-HA,Schlip,no,,,,,,,
+29616,NA-0057,small_airport,Schlip 2 67 Road Landing Site,-24.05190086364746,17.369699478149414,4173,AF,NA,NA-HA,Schlip,no,,,,,,,
+29617,NA-0058,small_airport,Schlip 2 87 Road Landing Site,-24.057199478149414,17.15999984741211,4383,AF,NA,NA-HA,Schlip,no,,,,,,,
+29618,NA-0059,small_airport,Schlip Kalkrand1 Landing Site,-24.00189971923828,16.89419937133789,4606,AF,NA,NA-HA,Schlip,no,,,,,,,
+29622,NA-0060,small_airport,Sossusvlei Lodge Landing Site,-24.49139976501465,15.823599815368652,2628,AF,NA,NA-HA,,no,,,,,,,
+29625,NA-0061,small_airport,Stamprietpan Ok Landing Site,-24.349700927734375,18.32670021057129,3822,AF,NA,NA-HA,Stampriet,no,,,,,,,
+29628,NA-0062,small_airport,Tatave Landing Site,-24.389999389648438,18.668100357055664,3839,AF,NA,NA-HA,,no,,,,,,,
+29629,NA-0063,small_airport,Tivoli Landing Site,-23.461700439453125,18.014400482177734,4386,AF,NA,NA-KH,,no,,,,,,,
+29632,NA-0064,small_airport,Unbekannt Landing Site,-21.130800247192383,18.78969955444336,4718,AF,NA,NA-OH,,no,,,,,,,
+29633,NA-0065,small_airport,Weltevrede Rest Landing Site,-24.18079948425293,15.977499961853027,3563,AF,NA,NA-HA,,no,,,,,,,
+29634,NA-0066,small_airport,Wittenau Pfanne Landing Site,-23.463899612426758,18.873300552368164,4222,AF,NA,NA-OH,,no,,,,,,,
+29636,NA-0067,small_airport,Geluk Airstrip,-24.6733,15.7919,2402,AF,NA,NA-HA,Sesriem,no,,,,,,,Witwater West Airport
+29637,NA-0068,small_airport,Wohlzufrieden Airport,-24.19059944152832,18.161100387573242,3960,AF,NA,NA-HA,,no,,,,,,,
+42334,NA-0069,small_airport,Rietfontein Airport,-26.728918,20.033333,2750,AF,NA,NA-KA,Rietfontein,no,FYRF,,FYRF,,,,
+42335,NA-0070,small_airport,Guibes Landing Strip,-26.700000762939453,16.950000762939453,4091,AF,NA,NA-KA,,no,,,,,,,
+42336,NA-0071,small_airport,Keetmansh Railroad Airport,-26.593050003051758,18.1422176361084,3231,AF,NA,NA-KA,Keetmanshoop,no,,,,,,,
+42337,NA-0072,small_airport,Klipdrif Airstrip,-26.516666412353516,16.916667938232422,4245,AF,NA,NA-KA,,no,,,,,,,
+42338,NA-0073,small_airport,Zuuberg Landing Site,-26.266666412353516,17,3645,AF,NA,NA-KA,,no,,,,,,,
+42339,NA-0074,small_airport,Koes Airport,-25.934582,19.115206,3175,AF,NA,NA-KA,Koes,no,FYKS,,FYKS,,,,
+42340,NA-0075,small_airport,Tses Airstrip,-25.890283584594727,18.12638282775879,3152,AF,NA,NA-KA,Tses,no,,,,,,,
+42342,NA-0077,closed,Mata Mata Landing Site,-25.7677822113,20,3125,AF,NA,NA-KA,,no,,,,,,,
+42343,NA-0078,small_airport,Brukkaros Landing Strip,-25.69945,18.053049,3190,AF,NA,NA-KA,Brukkaros,no,FYBK,,FYBK,,,,
+42344,NA-0079,small_airport,Finger Gottes Airstrip,-25.497217178344727,18.172500610351562,3461,AF,NA,NA-HA,,no,,,,,,,
+42345,NA-0080,small_airport,Tweerivier Landing Site,-25.456382751464844,19.43833351135254,3325,AF,NA,NA-HA,,no,,,,,,,
+42346,NA-0081,small_airport,Guamus Airport,-25.197782516479492,18.273616790771484,3838,AF,NA,NA-HA,,no,,,,,,,
+42347,NA-0082,small_airport,Gibeon Airport,-25.127216339111328,17.76194953918457,3428,AF,NA,NA-HA,Gibeon,no,,,,,,,
+42348,NA-0083,small_airport,Witbooisvley Landing Site,-25.068883895874023,18.45166778564453,3813,AF,NA,NA-HA,Witbooisvley,no,,,,,,,
+42349,NA-0084,small_airport,Maltahoehe S Airport,-24.835599899291992,16.975200653076172,4465,AF,NA,NA-HA,Maltahoehe,no,,,,,,,
+42350,NA-0085,small_airport,Katzensteg Airport,-24.769716262817383,18.988332748413086,3683,AF,NA,NA-HA,,no,,,,,,,
+342731,NA-0086,small_airport,Plum Aerodrome,-23.054218,14.604663,207,AF,NA,NA-ER,Plum,no,,,,,,,
+42354,NA-0089,small_airport,Wandervogel Airstrip,-24.63916778564453,19.703332901000977,3605,AF,NA,NA-HA,,no,,,,,,,
+42355,NA-0090,small_airport,Kouwater Landing Site,-24.62638282775879,18.043617248535156,3777,AF,NA,NA-HA,,no,,,,,,,
+42356,NA-0091,small_airport,Salzbrunn Airstrip,-24.382699966430664,17.96980094909668,3863,AF,NA,NA-HA,,no,,,,,,,
+42357,NA-0092,small_airport,Gianti-1 Airport,-24.252599716186523,16.315500259399414,4521,AF,NA,NA-HA,,no,,,,,,,
+42358,NA-0093,small_airport,Kub Landing Site,-24.21554946899414,17.49333381652832,3982,AF,NA,NA-HA,Kub,no,,,,,,,
+42359,NA-0094,small_airport,Twilight Airstrip,-24.167217254638672,17.989166259765625,4009,AF,NA,NA-HA,,no,,,,,,,
+42360,NA-0095,small_airport,Bullsport Landig Site,-24.116666793823242,16.366666793823242,5120,AF,NA,NA-HA,,no,,,,,,,
+42361,NA-0096,small_airport,Morester Landing Site,-24.116117477416992,19.977783203125,3863,AF,NA,NA-HA,,no,,,,,,,
+42362,NA-0097,small_airport,Lidfontein Landing Site,-24.078646,18.184487,3975,AF,NA,NA-HA,,no,,,,,,,
+345910,NA-0098,small_airport,Orutjandja Airport,-18.8839,13.481598,2477,AF,NA,NA-KU,,no,,,,,,,
+42364,NA-0099,small_airport,Nabus Landing Site,-24.038333892822266,18.975000381469727,3968,AF,NA,NA-HA,,no,,,,,,,
+42365,NA-0100,small_airport,Runnersrest Landing Site,-24.01333236694336,17.74471664428711,4031,AF,NA,NA-HA,,no,,,,,,,
+42366,NA-0101,small_airport,Victory Airstrip,-23.969717025756836,18.269166946411133,4048,AF,NA,NA-HA,,no,,,,,,,
+42367,NA-0102,small_airport,Rietoog Airport,-23.96666717529297,16.56388282775879,4902,AF,NA,NA-HA,Rietoog,no,,,,,,,
+42368,NA-0103,small_airport,Hoachanas Airport,-23.915000915527344,18.04916763305664,4137,AF,NA,NA-HA,Hoachanas,no,,,,,,,
+42369,NA-0104,small_airport,Droeplaas Landing Site,-23.81861686706543,19.082500457763672,4058,AF,NA,NA-HA,,no,,,,,,,
+42370,NA-0105,small_airport,Tsumis Airport,-23.72861671447754,17.440000534057617,4178,AF,NA,NA-HA,Tsumis,no,,,,,,,
+42371,NA-0106,small_airport,Bimsfarm Landing Site,-23.72833251953125,18.147216796875,4215,AF,NA,NA-HA,,no,,,,,,,
+42372,NA-0107,small_airport,Olifantwater West Landing Site,-23.704999923706055,18.36166763305664,4187,AF,NA,NA-HA,,no,,,,,,,
+42373,NA-0108,small_airport,Gomnab Airport,-23.69179916381836,18.27239990234375,4190,AF,NA,NA-HA,,no,,,,,,,
+42374,NA-0109,small_airport,Neuloore Landing Site,-23.68221664428711,18.405550003051758,4172,AF,NA,NA-HA,,no,,,,,,,
+42375,NA-0110,small_airport,Nauchas Landing Site,-23.633333206176758,16.325000762939453,5842,AF,NA,NA-KH,Nauchas,no,,,,,,,
+42376,NA-0111,small_airport,Kaukerus Landing Site,-23.63937,17.864017,4314,AF,NA,NA-HA,,no,,,,,,,
+42377,NA-0112,small_airport,Cowdray Airstrip,-23.54471778869629,17.787782669067383,4314,AF,NA,NA-KH,,no,,,,,,,
+42378,NA-0113,small_airport,Rheinpfalz Landing Site,-23.538126,17.991291,4362,AF,NA,NA-KH,,no,,,,,,,
+42379,NA-0114,small_airport,Leonardville Airport,-23.51502,18.789507,4166,AF,NA,NA-OH,Leonardville,no,FYLV,,FYLV,,,,
+42380,NA-0115,small_airport,Beenbreek Landing Site,-23.474603,17.948042,4399,AF,NA,NA-KH,,no,FYBB,,FYBB,,,,
+42381,NA-0116,small_airport,Gamsberg Landing Site,-23.36669921875,16.25,5885,AF,NA,NA-KH,Gamsberg,no,,,,,,,
+42382,NA-0117,small_airport,Gams Farm Landing Site,-23.366666793823242,16.299999237060547,6063,AF,NA,NA-KH,,no,,,,,,,
+42383,NA-0118,closed,Rehoboth Town Airport,-23.321667,17.071117,4537,AF,NA,NA-HA,Rehoboth,no,,,,,,,
+42384,NA-0119,small_airport,Klein Nauas Landing Site,-23.316667556762695,17.844167709350586,4474,AF,NA,NA-KH,Klein Nauas,no,,,,,,,
+42385,NA-0120,small_airport,Rehoboth (Oanob Resort) Airport,-23.313496,17.042046,4537,AF,NA,NA-HA,Rehoboth,no,FYRH,,FYRH,,,,FYRH
+42386,NA-0121,closed,Rehoboth Station Airport,-23.310551,17.188334,4537,AF,NA,NA-HA,Rehoboth,no,,,,,,,
+42387,NA-0122,small_airport,Rooisand Airport,-23.291201,16.110701,3796,AF,NA,NA-KH,Chausib,no,,,,,,,
+42388,NA-0123,small_airport,Goellschau Farm Landing Site,-23.274999618530273,16.538883209228516,5934,AF,NA,NA-KH,Goellschau,no,,,,,,,
+42389,NA-0124,small_airport,Louwater S M7 Airport,-23.258301,17.9699,4504,AF,NA,NA-KH,,no,,,,,,,
+42390,NA-0125,small_airport,Garib Landing Site,-23.135000228881836,17.63279914855957,4750,AF,NA,NA-KH,Garib,no,,,,,,,
+42391,NA-0126,small_airport,Nossob Gabel Landing Site,-23.120283126831055,18.70166778564453,4178,AF,NA,NA-OH,,no,,,,,,,
+42392,NA-0127,small_airport,Doornpoort Airstrip,-23.073883056640625,18.051382064819336,4597,AF,NA,NA-KH,,no,,,,,,,
+42393,NA-0128,small_airport,Oamites Landing Strip,-23.00749969482422,17.1169490814209,5450,AF,NA,NA-KH,Oamites,no,,,,,,,
+42394,NA-0129,small_airport,Bergland Landing  Strip,-22.973333,17.144716,5517,AF,NA,NA-KH,,no,,,,,,,
+42395,NA-0130,small_airport,Krumneck Airport,-22.961383819580078,16.934450149536133,5768,AF,NA,NA-KH,Krumneck,no,,,,,,,
+42396,NA-0131,small_airport,Keitzaub Landing Site,-22.810283660888672,18.849716186523438,4469,AF,NA,NA-OH,,no,,,,,,,
+42397,NA-0132,small_airport,Spatzenfeld Landing Site,-22.785282135009766,18.88971710205078,4528,AF,NA,NA-OH,,no,,,,,,,
+42398,NA-0133,small_airport,Aris Landrig Strip,-22.756383895874023,17.13526725769043,5820,AF,NA,NA-KH,Aris,no,,,,,,,
+42399,NA-0134,small_airport,Okapanje Airport,-22.58916664123535,17.96554946899414,4922,AF,NA,NA-KH,Okapanje,no,,,,,,,
+42400,NA-0135,small_airport,Gobabis Street-T Airport,-22.43611717224121,19.01361656188965,4815,AF,NA,NA-OH,Gobabis,no,,,,,,,
+42401,NA-0136,small_airport,Ninette Landing Site,-22.399999618530273,18.75,4836,AF,NA,NA-OH,,no,,,,,,,
+42402,NA-0137,small_airport,Solingen Airstrip,-22.39638328552246,19.11083221435547,4866,AF,NA,NA-OH,,no,,,,,,,
+42403,NA-0138,small_airport,Eintracht Airstrip,-22.353050231933594,18.2450008392334,4958,AF,NA,NA-OH,,no,,,,,,,
+42404,NA-0139,small_airport,Otjihaenena Landing Strip,-22.290283203125,17.77138328552246,5276,AF,NA,NA-KH,Otjihaenena,no,,,,,,,
+42405,NA-0140,small_airport,Sandfontein Airstrip,-22.280282974243164,20,4161,AF,NA,NA-OH,Sandfontein,no,,,,,,,
+42406,NA-0141,small_airport,Buitepos Airstrip,-22.266707,19.99906,4210,AF,NA,NA-OH,Buitepos,no,FYBT,,FYBT,,,,
+42407,NA-0142,small_airport,Drimiopsis Landing Site,-22.066667556762695,19.066667556762695,5023,AF,NA,NA-OH,Drimiopsis,no,,,,,,,
+42408,NA-0143,small_airport,Swa Knie Landing Site,-22,20,4345,AF,NA,NA-OH,,no,,,,,,,
+42409,NA-0144,small_airport,Wilskrag Landing Site,-22,20.627782821655273,4094,AF,NA,NA-OH,,no,,,,,,,
+42410,NA-0145,small_airport,Albrechts Aistrip,-21.9455509185791,16.06999969482422,4478,AF,NA,NA-ER,,no,,,,,,,
+42411,NA-0146,small_airport,Okahennesiva Landing Site,-21.86528205871582,18.402782440185547,5284,AF,NA,NA-OH,,no,,,,,,,
+42412,NA-0147,small_airport,Steinhausen Landing Site,-21.82444953918457,18.231950759887695,5382,AF,NA,NA-OH,Steinhausen,no,,,,,,,
+42413,NA-0148,small_airport,Fortuna Landing Site,-21.808332443237305,19.90833282470703,4389,AF,NA,NA-OH,,no,,,,,,,
+42414,NA-0149,small_airport,Okamapu Landing Site,-21.745815,17.887208,5541,AF,NA,NA-OD,,no,FYMP,,FYMP,,,,
+42415,NA-0150,small_airport,Epukiro North Landing Site,-21.67526626586914,19.21693229675293,4770,AF,NA,NA-OH,Epukiro,no,,,,,,,
+42416,NA-0151,small_airport,Epukiru Airport,-21.616666793823242,19.399999618530273,4633,AF,NA,NA-OH,Epukiro,no,,,,,,,
+42417,NA-0152,small_airport,Onduruqea Lodge Airport,-21.602500915527344,16.073299407958984,4149,AF,NA,NA-ER,,no,,,,,,,
+42418,NA-0153,small_airport,Hochfeld Airport,-21.49028205871582,17.85194969177246,5127,AF,NA,NA-OD,Hochfeld,no,,,,,,,
+42419,NA-0154,small_airport,Godehoop Landing Site,-21.28333282470703,15.533332824707031,3567,AF,NA,NA-ER,Okombahe,no,,,,,,,
+42420,NA-0155,small_airport,Rhenoster K Airport,-21.165283203125,16.40250015258789,4775,AF,NA,NA-ER,,no,,,,,,,
+42421,NA-0156,small_airport,Omaha Landing Site,-21.13195037841797,16.5261173248291,4954,AF,NA,NA-OD,,no,,,,,,,
+42422,NA-0157,small_airport,Otjiwarongo Center Airport,-20.463882446289062,16.647783279418945,4850,AF,NA,NA-OD,Otjiwarongo,no,,,,,,,
+315399,NA-0158,small_airport,Isibis Airstrip,-23.4178,16.5075,5600,AF,NA,NA-KH,Isibis,no,,,,,,,
+318395,NA-0159,small_airport,Khorixas Airport,-20.366192,15.059298,3353,AF,NA,NA-KU,Khorixas,no,FYKX,,FYKX,,,,
+318396,NA-0160,small_airport,Okangwati Airport,-17.43873,13.2782,3555,AF,NA,NA-KU,Okaongwati,no,FYKW,,FYKW,,,,Okanguati
+318397,NA-0161,small_airport,Okongo Airport,-17.565947,17.225298,,AF,NA,NA-OW,Okongo,no,,,,,,,
+318401,NA-0162,small_airport,Kongola Airport,-17.775197,23.307089,,AF,NA,NA-CA,Kongola,no,,,,,,,
+318402,NA-0163,closed,Susuwe Airport,-17.775984,23.278472,,AF,NA,NA-CA,Kongola,no,,,,,,,
+318404,NA-0164,small_airport,Sikereti Airport,-19.104117,20.698375,,AF,NA,NA-KE,Sikereti,no,,,,,,,
+318405,NA-0165,small_airport,Otjituuo Airport,-19.652406,18.558635,,AF,NA,NA-OD,Otjituuo,no,,,,,,,
+318406,NA-0166,small_airport,Okakarara Airport,-20.601996,17.468807,,AF,NA,NA-OD,Okakarara,no,,,,,,,
+318532,NA-0167,small_airport,B8 Airstrip,-19.059552,18.664579,,AF,NA,NA-OD,,no,,,,,,,
+318534,NA-0168,small_airport,Palmwag Airport,-19.873201,13.943931,,AF,NA,NA-KU,Palmwag,no,,,,,,,
+318535,NA-0169,small_airport,Ehomba Airport,-17.488,13.836836,3578,AF,NA,NA-KU,Ehomba,no,FYEH,,FYEH,,,,Swartbooisdrift
+318537,NA-0170,small_airport,Uukwaluudhi Airport,-18.109282,14.410431,,AF,NA,NA-OS,,no,,,,,,,
+318834,NA-0171,small_airport,Outapi Airport,-17.574847,15.007946,,AF,NA,NA-OS,Outapi,no,,,,,,,
+318844,NA-0172,small_airport,Haklesdoorn Airport,-28.886092,18.239166,,AF,NA,NA-KA,Haklesdoorn,no,,,,,,,
+319258,NA-0173,small_airport,Ndonga Linena Airstrip,-17.98345,20.534708,3443,AF,NA,NA-KW,Shitemo,no,FYSI,,FYSI,,,,
+322414,NA-0174,small_airport,Farm Etemba Landing Strip,-21.405111,15.606778,3503,AF,NA,NA-ER,Etemba Wilderness Camp,no,,,,,,,
+322415,NA-0175,small_airport,Farm Dawib Ost Landing Strip,-21.774528,15.515361,3503,AF,NA,NA-ER,Hohenstein Lodge,no,,,,,,,
+322416,NA-0176,small_airport,Kalkrand Airfield,-24.07675,17.610417,4061,AF,NA,NA-HA,Kalkrand,no,,,,,,,"Farm Gurus Landing Strip, FYKD"
+345911,NA-0177,small_airport,Desert Rhino Camp Airstrip,-20.036661,13.844147,,AF,NA,NA-KU,,no,,,,,,,
+351688,NA-0178,small_airport,Namushasha River Lodge Airport,-17.98384,23.30932,3161,AF,NA,NA-CA,Ngonga,no,,,,,,,
+353241,NA-0179,small_airport,Skuit Drift Airport,-28.37664,19.77924,3150,AF,NA,NA-KA,Skuit Drift,no,,,,,,,
+3034,NA-0180,closed,Rosh Pinah Airport,-27.9643,16.753901,1274,AF,NA,NA-KA,Rosh Pinah,no,,,,,,,"FYRP, FYRP"
+595026,NA-0181,small_airport,Bakers Bay Airstrip,-27.66285,15.53276,,AF,NA,NA-KA,Angra-Juntas,no,,,,,,,
+595077,NA-0182,closed,Former Aus Airfield,-26.69351,16.31889,4898,AF,NA,NA-KA,Aus,no,,,,,,,
+595300,NA-0183,small_airport,Mushara Lodge Airfield,-18.8231,17.14528,3701,AF,NA,NA-OT,Mokuti Lodge,no,,,,,,,
+595301,NA-0184,small_airport,Okahirongo River Camp Airstrip,-17.2584,12.43087,919,AF,NA,NA-KU,Otjinhungwa,no,,,,,,,
+595434,NA-0185,small_airport,Brandberg White Lady Lodge Airfield,-21.0267,14.67952,1555,AF,NA,NA-ER,Uis,no,,,,,,,
+595435,NA-0186,small_airport,Onduli Ridge Airstrip,-20.67293,14.51987,2510,AF,NA,NA-KU,Twyfelfontein,no,,,,,,,
+595436,NA-0187,heliport,Omdel Dam Heliport,-21.89777,14.54236,883,AF,NA,NA-ER,Henties Bay,no,,,,,,,Omaruru Delta
+595494,NA-0188,small_airport,Mapulanga Airstrip,-17.86823,23.34095,3176,AF,NA,NA-CA,Choi Village,no,,,,,,,
+602498,NA-0189,small_airport,Erindi Ranch Airstrip,-21.536138,16.392607,5742,AF,NA,NA-ER,,no,,,,,,,
+31662,NFCI,small_airport,Cicia Airport,-17.7432994843,-179.341995239,13,OC,FJ,FJ-E,Cicia,yes,NFCI,ICI,NFCI,,,https://en.wikipedia.org/wiki/Cicia_Airport,
+312330,NFCS,seaplane_base,Castaway Island Seaplane Base,-17.7358,177.129,0,OC,FJ,FJ-W,Castaway Island,no,NFCS,CST,NFCS,,,,
+301882,NFFA,small_airport,Ba Airport,-17.530799,177.690506,20,OC,FJ,FJ-W,Ba,no,,,NFFA,,,,BFJ
+4959,NFFN,large_airport,Nadi International Airport,-17.761822,177.437843,59,OC,FJ,FJ-W,Nadi,yes,NFFN,NAN,NFFN,,,https://en.wikipedia.org/wiki/Nadi_International_Airport,
+32176,NFFO,small_airport,Malolo Lailai Island Airport,-17.778448,177.196996,10,OC,FJ,FJ-W,Malolo Lailai Island,yes,NFFO,PTF,NFFO,,,https://en.wikipedia.org/wiki/Malolo_Lailai_Airport,
+313476,NFFR,small_airport,Rabi Island Airport,-16.5337,179.9757,88,OC,FJ,FJ-N,Rabi Island,no,NFFR,RBI,NFFR,,,,
+344020,NFGO,small_airport,Mago Island Airstrip,-17.438646,-179.163601,315,OC,FJ,FJ-E,Mago Island,no,,,NFGO,,,,
+32023,NFKB,small_airport,Kaibu Island Airport,-17.254199981689453,-179.48899841308594,,OC,FJ,FJ-N,Kaibu Island,no,,,NFKB,,,,
+31738,NFKD,small_airport,Vunisea Airport,-19.058099746699998,178.156997681,6,OC,FJ,FJ-E,Vunisea,yes,NFKD,KDV,NFKD,,,https://en.wikipedia.org/wiki/List_of_airports_in_Fiji,Kadavu Island
+31926,NFMA,small_airport,Mana Island Airport,-17.672844,177.0985,,OC,FJ,FJ-W,Mana Island,yes,NFMA,MNF,NFMA,,,https://en.wikipedia.org/wiki/Mana_Island_Airport,
+31895,NFMO,small_airport,Moala Airport,-18.566699981699998,179.951004028,13,OC,FJ,FJ-E,Moala,yes,NFMO,MFJ,NFMO,,,https://en.wikipedia.org/wiki/Moala_Airport,
+4960,NFNA,large_airport,Nausori International Airport,-18.044226,178.561486,17,OC,FJ,FJ-C,Nausori,yes,NFNA,SUV,NFNA,,,https://en.wikipedia.org/wiki/Nausori_International_Airport,
+31810,NFNB,small_airport,Levuka Airfield,-17.7110996246,178.759002686,11,OC,FJ,FJ-E,Bureta,yes,NFNB,LEV,NFNB,,,https://en.wikipedia.org/wiki/Levuka_Airfield,
+316625,NFND,small_airport,Nanuku Airport,-18.2553,178.0492,21,OC,FJ,FJ-C,Nanuku Auberge Resort,no,NFND,PHR,NFND,,https://nanukuresort.com/,,Taunovo
+32026,NFNG,small_airport,Ngau Airport,-18.115600585899998,179.339996338,50,OC,FJ,FJ-E,Ngau,yes,NFNG,NGI,NFNG,,,https://en.wikipedia.org/wiki/Ngau_Airport,
+31860,NFNH,small_airport,Laucala Island Airport,-16.7481,-179.667007,10,OC,FJ,FJ-N,Laucala Island,no,NFNH,LUC,NFNH,,,https://en.wikipedia.org/wiki/Laucala_Airport,
+31829,NFNK,small_airport,Lakeba Island Airport,-18.1991996765,-178.817001343,280,OC,FJ,FJ-E,Lakeba Island,yes,NFNK,LKB,NFNK,,,https://en.wikipedia.org/wiki/Lakeba_Airport,
+4961,NFNL,medium_airport,Labasa Airport,-16.4667,179.339996,44,OC,FJ,FJ-N,Labasa,yes,NFNL,LBS,NFNL,,,https://en.wikipedia.org/wiki/Lambasa_Airport,
+32485,NFNM,small_airport,Matei Airport,-16.690599,-179.876999,60,OC,FJ,FJ-N,Matei,yes,NFNM,TVU,NFNM,,,https://en.wikipedia.org/wiki/Matei_Airport,Taveuni
+31789,NFNO,small_airport,Koro Island Airport,-17.3458003998,179.42199707,358,OC,FJ,FJ-E,Koro Island,yes,NFNO,KXF,NFNO,,,https://en.wikipedia.org/wiki/Koro_Airport,
+32233,NFNR,small_airport,Rotuma Airport,-12.482500076293945,177.0709991455078,22,OC,FJ,FJ-R,Rotuma,yes,NFNR,RTA,NFNR,,,https://en.wikipedia.org/wiki/Rotuma_Island_Airport,Elsee
+32397,NFNS,small_airport,Savusavu Airport,-16.803394,179.340587,17,OC,FJ,FJ-N,Savusavu,yes,NFNS,SVU,NFNS,,,https://en.wikipedia.org/wiki/Savusavu_Airport,
+31719,NFNW,small_airport,Wakaya Island Airport,-17.617000579833984,179.01699829101562,130,OC,FJ,FJ-E,Wakaya Island,no,NFNW,KAY,NFNW,,,,
+32113,NFOL,small_airport,Ono-i-Lau Airport,-20.6589,-178.7411,110,OC,FJ,FJ-E,Ono-i-Lau,no,NFOL,ONU,NFOL,,,,
+312331,NFRS,seaplane_base,Treasure Island Seaplane Base,-17.6554,177.2654,0,OC,FJ,FJ-W,Treasure Island Resort,no,,,NFRS,,,,
+32717,NFSW,small_airport,Yasawa Island Airport,-16.7589,177.544998,29,OC,FJ,FJ-W,Yasawa Island,yes,NFSW,YAS,NFSW,,https://airportsfiji.com/ais-fiji/?page_id=234,https://en.wikipedia.org/wiki/Yasawa_Island_Airport,
+315187,NFUL,seaplane_base,Turtle Island Seaplane Base,-16.966,177.368,0,OC,FJ,FJ-W,Nanuya Levu Island,no,,TTL,NFUL,,,,
+35321,NFVB,small_airport,Vanua Balavu Airport,-17.268999099731445,-178.9759979248047,76,OC,FJ,FJ-E,Vanua Balavu,yes,NFVB,VBV,NFVB,,,https://en.wikipedia.org/wiki/Vanuabalavu_Airport,Vanuabalavu
+32600,NFVL,small_airport,Vatulele Airport,-18.512500762939453,177.63900756835938,36,OC,FJ,FJ-W,Vatulele,no,NFVL,VTF,NFVL,,,,
+9000001,XX01,small_airport,Injected test row: missing country,64.0,-21.0,100,EU,,IS-1,Test,no,,,,,,,
+9000002,XX02,small_airport,Injected test row: latitude out of range,91.5,-21.0,100,EU,IS,IS-1,Test,no,,,,,,,
+9000003,XX03,small_airport,Injected test row: non-numeric longitude,64.0,east,100,EU,IS,IS-1,Test,no,,,,,,,
+9000004,XX04,spaceport,Injected test row: unknown airport type,64.0,-21.0,100,EU,IS,IS-1,Test,no,,,,,,,
+9000005,XX05,small_airport,Injected test row: country code not in countries.csv,64.0,-21.0,100,EU,QQ,IS-1,Test,no,,,,,,,
+9000006,XX06,small_airport,Injected test row: non-numeric elevation,64.0,-21.0,high,EU,IS,IS-1,Test,no,,,,,,,
+2539,EIWF,medium_airport,Waterford Airport,52.187199,-7.08696,119,EU,IE,IE-WD,Waterford,no,EIWF,WAT,EIWF,,http://flywaterford.com/,https://en.wikipedia.org/wiki/Waterford_Airport,

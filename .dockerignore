@@ -1,0 +1,25 @@
+# Built for the host; the image builds its own environment
+.venv/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Not part of the program
+.git/
+.github/
+assets/
+evidence/
+scripts/
+README.md
+compose.yaml
+Dockerfile
+.dockerignore
+
+# Results of local runs
+output/
+
+# Credentials and keys
+.env
+.aws/
+*.pem
+.ruff_cache/

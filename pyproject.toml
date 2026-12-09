@@ -1,0 +1,29 @@
+[project]
+name = "airports-etl"
+version = "1.0.0"
+description = "Containerized ETL pipeline: OurAirports airports and countries to a per-country airport summary"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Andrew Lohman" }]
+requires-python = ">=3.13"
+dependencies = [
+    "pandas>=2.2",
+    "sqlalchemy>=2.0",
+    # The [rsa] extra adds `cryptography`, which MySQL 8's default login method needs.
+    "pymysql[rsa]>=1.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+# The container runs as a non-root user who may not write to /app, so pytest's cache is off.
+addopts = "-v -p no:cacheprovider"

@@ -1,0 +1,7 @@
+id,ident,name,type,latitude_deg,longitude_deg,elevation_ft,iso_country,scheduled_service,reason
+9000001,XX01,Injected test row: missing country,small_airport,64.0,-21.0,100,,no,missing_iso_country
+9000002,XX02,Injected test row: latitude out of range,small_airport,91.5,-21.0,100,IS,no,invalid_latitude
+9000003,XX03,Injected test row: non-numeric longitude,small_airport,64.0,east,100,IS,no,invalid_longitude
+9000004,XX04,Injected test row: unknown airport type,spaceport,64.0,-21.0,100,IS,no,unknown_type
+9000006,XX06,Injected test row: non-numeric elevation,small_airport,64.0,-21.0,high,IS,no,invalid_elevation
+9000005,XX05,Injected test row: country code not in countries.csv,small_airport,64.0,-21.0,100,QQ,no,unknown_country

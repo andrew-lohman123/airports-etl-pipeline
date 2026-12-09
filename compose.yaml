@@ -1,0 +1,45 @@
+# The pipeline plus a MySQL database, for the database load. See "Load into MySQL" in README.md.
+#
+#   cp .env.example .env              # then change the two passwords in .env
+#   docker compose run --rm --build etl
+#   docker compose down -v            # when you are done: removes both containers and the data volume
+#
+# Compose reads the variables below from .env, which git ignores. No password is in this file.
+services:
+  db:
+    image: mysql:8.4
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?set MYSQL_ROOT_PASSWORD in .env}
+      MYSQL_DATABASE: ${DBNAME:?set DBNAME in .env}
+      MYSQL_USER: ${DBUSER:?set DBUSER in .env}
+      MYSQL_PASSWORD: ${DBPASS:?set DBPASS in .env}
+    volumes:
+      - db-data:/var/lib/mysql
+    healthcheck:
+      # 127.0.0.1 forces a network connection, which succeeds only once MySQL is fully started
+      test: ["CMD-SHELL", "mysqladmin ping -h 127.0.0.1 -u root -p\"$$MYSQL_ROOT_PASSWORD\" --silent"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+      start_period: 20s
+
+  etl:
+    build: .
+    image: airports-etl:1.0.0
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DBHOST: db
+      DBPORT: "3306"
+      DBUSER: ${DBUSER}
+      DBPASS: ${DBPASS}
+      DBNAME: ${DBNAME}
+    # Write output/ as your own user (set HOST_UID and HOST_GID in .env if yours are not 1000)
+    user: "${HOST_UID:-1000}:${HOST_GID:-1000}"
+    volumes:
+      - ./data:/app/data:ro
+      - ./output:/app/output
+
+volumes:
+  db-data:

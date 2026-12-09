@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 800" width="1060" height="800" font-family="Helvetica, Arial, sans-serif">
+  <title>airports-etl architecture: host folders, the Docker container with Extract, Transform, and Load, and the optional MySQL container</title>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#374151"/>
+    </marker>
+    <style>
+      .title { font-size: 18px; font-weight: 700; fill: #111827; }
+      .stage { font-size: 19px; font-weight: 700; fill: #1E3A8A; }
+      .file { font-family: "DejaVu Sans Mono", Menlo, Consolas, monospace; font-size: 13px; fill: #1F2937; }
+      .body { font-size: 14px; fill: #1F2937; }
+      .small { font-size: 13px; fill: #4B5563; }
+      .flow { font-size: 13px; font-weight: 600; fill: #111827; paint-order: stroke; stroke: #FFFFFF; stroke-width: 5px; stroke-linejoin: round; }
+      .flow-in { font-size: 13px; font-weight: 600; fill: #111827; paint-order: stroke; stroke: #EFF5FC; stroke-width: 5px; stroke-linejoin: round; }
+      .line { stroke: #374151; stroke-width: 2; fill: none; }
+    </style>
+  </defs>
+
+  <rect x="0" y="0" width="1060" height="800" fill="#FFFFFF"/>
+
+  <!-- Docker container boundary -->
+  <rect x="230" y="60" width="810" height="430" rx="14" fill="#EFF5FC" stroke="#2563EB" stroke-width="2" stroke-dasharray="9 6"/>
+  <text x="635" y="90" text-anchor="middle" class="title">Docker container: image airports-etl:1.0.0</text>
+  <text x="635" y="112" text-anchor="middle" class="small">python:3.13-slim, runs as user app; pipeline.py runs Extract, Transform, Load in order and times the run</text>
+
+  <!-- Input: host folder -->
+  <rect x="20" y="170" width="175" height="210" rx="10" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="107" y="198" text-anchor="middle" class="title">Sample input</text>
+  <text x="107" y="226" text-anchor="middle" class="file">data/</text>
+  <text x="107" y="250" text-anchor="middle" class="file">airports.csv</text>
+  <text x="107" y="268" text-anchor="middle" class="small">817 rows</text>
+  <text x="107" y="292" text-anchor="middle" class="file">countries.csv</text>
+  <text x="107" y="310" text-anchor="middle" class="small">249 rows</text>
+  <text x="107" y="338" text-anchor="middle" class="body">CSV, UTF-8,</text>
+  <text x="107" y="356" text-anchor="middle" class="body">from OurAirports</text>
+  <text x="107" y="404" text-anchor="middle" class="small">Host folder ./data,</text>
+  <text x="107" y="421" text-anchor="middle" class="small">mounted read-only</text>
+  <text x="107" y="438" text-anchor="middle" class="small">at /app/data</text>
+  <text x="107" y="462" text-anchor="middle" class="small">(or https URLs of the</text>
+  <text x="107" y="479" text-anchor="middle" class="small">live OurAirports files)</text>
+
+  <!-- Extract -->
+  <rect x="255" y="140" width="185" height="320" rx="10" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="2"/>
+  <text x="347" y="170" text-anchor="middle" class="stage">Extract</text>
+  <text x="347" y="190" text-anchor="middle" class="file">extract.py</text>
+  <text x="270" y="224" class="body">Read both files with</text>
+  <text x="270" y="243" class="body">every value as text,</text>
+  <text x="270" y="262" class="body">so codes such as "NA"</text>
+  <text x="270" y="281" class="body">(Namibia, North</text>
+  <text x="270" y="300" class="body">America) are not</text>
+  <text x="270" y="319" class="body">turned into missing</text>
+  <text x="270" y="338" class="body">values.</text>
+  <text x="270" y="368" class="body">Check that the</text>
+  <text x="270" y="387" class="body">required columns</text>
+  <text x="270" y="406" class="body">exist; stop with a</text>
+  <text x="270" y="425" class="body">clear error if not.</text>
+
+  <!-- Transform -->
+  <rect x="520" y="140" width="245" height="320" rx="10" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="2"/>
+  <text x="642" y="170" text-anchor="middle" class="stage">Transform</text>
+  <text x="642" y="190" text-anchor="middle" class="file">transform.py</text>
+  <text x="534" y="224" class="body">1. Trim spaces, fix letter case</text>
+  <text x="534" y="246" class="body">2. Drop repeated airport ids</text>
+  <text x="534" y="268" class="body">3. Validate; reject bad rows</text>
+  <text x="552" y="287" class="body">with the reason</text>
+  <text x="534" y="309" class="body">4. Join countries by code</text>
+  <text x="534" y="331" class="body">5. Text to numbers, True/False</text>
+  <text x="534" y="353" class="body">6. Keep large, medium, and</text>
+  <text x="552" y="372" class="body">small airports</text>
+  <text x="534" y="394" class="body">7. Elevation: feet to meters</text>
+  <text x="534" y="416" class="body">8. Summarize by country</text>
+  <text x="534" y="440" class="small">counts, scheduled service, elevation</text>
+
+  <!-- Load -->
+  <rect x="845" y="140" width="175" height="320" rx="10" fill="#FFFFFF" stroke="#1E3A8A" stroke-width="2"/>
+  <text x="932" y="170" text-anchor="middle" class="stage">Load</text>
+  <text x="932" y="190" text-anchor="middle" class="file">load.py</text>
+  <text x="859" y="224" class="body">Write the summary,</text>
+  <text x="859" y="243" class="body">the clean airports,</text>
+  <text x="859" y="262" class="body">and the rejected</text>
+  <text x="859" y="281" class="body">rows as CSV.</text>
+  <text x="859" y="311" class="body">Write run metrics</text>
+  <text x="859" y="330" class="body">(records read,</text>
+  <text x="859" y="349" class="body">rejected, written,</text>
+  <text x="859" y="368" class="body">seconds) as JSON.</text>
+  <text x="859" y="398" class="body">If DBHOST is set:</text>
+  <text x="859" y="417" class="body">replace 2 tables</text>
+  <text x="859" y="436" class="body">in MySQL.</text>
+
+  <!-- Flows inside and into the container -->
+  <path class="line" d="M195,300 L253,300" marker-end="url(#arrow)"/>
+  <text x="213" y="290" text-anchor="middle" class="flow">CSV</text>
+
+  <path class="line" d="M440,300 L518,300" marker-end="url(#arrow)"/>
+  <text x="480" y="258" text-anchor="middle" class="flow-in">2 tables</text>
+  <text x="480" y="274" text-anchor="middle" class="flow-in">(pandas,</text>
+  <text x="480" y="290" text-anchor="middle" class="flow-in">all text)</text>
+
+  <path class="line" d="M765,300 L843,300" marker-end="url(#arrow)"/>
+  <text x="805" y="242" text-anchor="middle" class="flow-in">summary,</text>
+  <text x="805" y="258" text-anchor="middle" class="flow-in">clean,</text>
+  <text x="805" y="274" text-anchor="middle" class="flow-in">rejected</text>
+  <text x="805" y="290" text-anchor="middle" class="flow-in">+ counts</text>
+
+  <!-- Load to the host output folder -->
+  <path class="line" d="M965,460 L965,568" marker-end="url(#arrow)"/>
+  <text x="955" y="548" text-anchor="end" class="flow">CSV + JSON</text>
+
+  <!-- Load to MySQL -->
+  <path class="line" d="M880,460 L880,525 L600,525 L600,568" marker-end="url(#arrow)"/>
+  <text x="740" y="516" text-anchor="middle" class="flow">SQL rows (SQLAlchemy + PyMySQL)</text>
+
+  <!-- Output: host folder -->
+  <rect x="790" y="570" width="250" height="215" rx="10" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="915" y="598" text-anchor="middle" class="title">Saved output</text>
+  <text x="805" y="626" class="file">output/</text>
+  <text x="815" y="646" class="file">airports_by_country.csv</text>
+  <text x="815" y="664" class="file">airports_clean.csv</text>
+  <text x="815" y="682" class="file">rejected_records.csv</text>
+  <text x="815" y="700" class="file">run_metrics.json</text>
+  <text x="805" y="730" class="small">Host folder ./output, mounted at</text>
+  <text x="805" y="747" class="small">/app/output: the files stay after</text>
+  <text x="805" y="764" class="small">the container exits.</text>
+
+  <!-- MySQL: second container, optional -->
+  <rect x="440" y="570" width="320" height="215" rx="12" fill="#FFF7ED" stroke="#C2410C" stroke-width="2" stroke-dasharray="9 6"/>
+  <text x="600" y="598" text-anchor="middle" class="title">MySQL 8.4 container (optional)</text>
+  <text x="600" y="618" text-anchor="middle" class="small">Compose service db, or another MySQL server</text>
+  <text x="456" y="648" class="body">Database airports, tables:</text>
+  <text x="470" y="668" class="file">airports_by_country</text>
+  <text x="470" y="686" class="file">airports_clean</text>
+  <text x="456" y="714" class="body">Login from environment variables</text>
+  <text x="456" y="732" class="body">DBHOST, DBUSER, DBPASS, DBNAME</text>
+  <text x="456" y="760" class="small">Data stays in the Docker volume db-data.</text>
+
+  <!-- Notes and legend -->
+  <rect x="20" y="570" width="395" height="215" rx="10" fill="#FFFFFF" stroke="#D1D5DB" stroke-width="1.5"/>
+  <text x="36" y="598" class="title">Same image, also</text>
+  <text x="36" y="624" class="body">Tests: tests/ (pytest) run inside the container</text>
+  <text x="36" y="642" class="file">docker run --entrypoint pytest ...</text>
+  <text x="36" y="668" class="body">GitHub Actions builds and tests every push;</text>
+  <text x="36" y="686" class="body">a tag v1.0.0 publishes the image to ghcr.io.</text>
+  <line x1="36" y1="716" x2="76" y2="716" stroke="#2563EB" stroke-width="2" stroke-dasharray="9 6"/>
+  <text x="86" y="721" class="small">dashed border: container boundary</text>
+  <rect x="36" y="736" width="40" height="18" rx="4" fill="#F3F4F6" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="86" y="750" class="small">gray box: folder on the host computer</text>
+  <line x1="36" y1="772" x2="72" y2="772" stroke="#374151" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="86" y="777" class="small">arrow: data flow, labeled with its format</text>
+</svg>

@@ -1,0 +1,25 @@
+# Python virtual environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Secrets: never commit credentials, tokens, or private keys
+.env
+.aws/
+*credentials*
+*.pem
+.docker/
+
+# Results of local runs (expected_output/ holds the reference copy)
+output/*
+!output/.gitkeep
+
+# Container image archives
+*.tar
